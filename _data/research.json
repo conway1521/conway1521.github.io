@@ -4,7 +4,7 @@
    "key": "labor",
    "title": "Labor markets",
    "q": "What do public data say about each occupation, below the official figures?",
-   "overview": "At Radius I kept being asked about particular occupations, how many people leave them, where their workers come from and what training into them leads to, and the official statistics could answer only for broad groups. So I started building the answers myself from public data, the same way for every detailed occupation and, where I could, every state. Each paper below is one of those estimates, checked against the official figures and put to work on a question someone actually asked me. The research and the writing are my own, not Radius&rsquo;s."
+   "overview": "Throughout my work I kept being asked about particular occupations, how many people leave them, where their workers come from and what training into them leads to, and the official statistics could answer only for broad groups. So I started building the answers myself from public data, the same way for every detailed occupation and, where I could, every state. Each paper below is one of those estimates, checked against the official figures and put to work on a question someone actually asked me."
   },
   {
    "key": "ai",
@@ -35,62 +35,104 @@
   {
    "id": "flows",
    "area": "labor",
-   "k": "draft",
+   "k": "wp",
    "s": "Occupational flows",
    "title": "An occupational flow account for the United States, 2009 to 2025",
-   "kind": "Paper in progress",
-   "date": "Begun 2025 · in progress",
-   "plain": "How often do people really change occupation? The standard survey is a shaky guide, as a growing share of its answers are filled in from other people. I rebuild the count from the people who actually answered, occupation by occupation, along with where each occupation’s workers come from and where they go.",
-   "when": "",
-   "links": []
+   "kind": "Working paper",
+   "date": "Begun 2025 · working paper, May 2025, revised October 2026",
+   "ref": "AC-WP-2025-01 · Version 1.2",
+   "plain": "How often do people really change occupation? In the standard survey, the March supplement of the Current Population Survey, a fifth of recent records are filled in from a donor, and those records show a change of occupation in 44 percent of cases against 4.1 percent among people who actually answered, which means they supply nearly three quarters of the changes the files record. I rebuild the count on respondents alone for 214 occupations from 2009 to 2025, with standard errors and the full matrix of where each occupation’s workers come from and go, and across occupations it agrees with the official transfer rates of the Bureau of Labor Statistics. The rise in measured mobility after 2009, by contrast, belongs mostly or wholly to the filled-in records, whose share doubled, while respondents show no rise at all.",
+   "when": "May 2025, revised October 2026",
+   "links": [
+    {
+     "label": "Download the paper",
+     "href": "/assets/papers/occupational-flows.pdf"
+    }
+   ],
+   "abs": "Planning requires knowing how often people change occupation and where each named occupation's workers come from and go, with a measure of precision, and no published source gives this. The usual source, the March supplement of the Current Population Survey, carries a hazard. A fifth of recent records were filled in from a donor, and these records show a change of occupation in 44 per cent of cases against 4.1 per cent among respondents, supply nearly three quarters of the changes the files record, and are almost never marked by the harmonised quality flag. I build an occupational flow account on respondents alone for 214 occupations from 2009 to 2025, with replicate standard errors and the origin by destination matrix. Across occupations it agrees with the official transfer rates of the Bureau of Labor Statistics, which show no sign of the imputed records. Applied to the trend, the account shows that the rise in measured mobility after 2009 belongs mostly or wholly to the imputed records, whose share doubled, while respondents show no rise. For each occupation it gives every inflow and outflow with its standard error. In the industry shock of 2020 and 2021, with the exposure of 94 occupational groups to industry growth as an instrument for their employment growth, most of the response the supplement registers came through fewer departures out of employment, a division shaped by the survey's reference periods, and in ordinary years the instrument has no power.",
+   "download": "/assets/papers/occupational-flows.pdf",
+   "download_label": "Download"
   },
   {
    "id": "migration",
    "area": "labor",
-   "k": "draft",
+   "k": "wp",
    "s": "Distance and occupation",
    "title": "Distance and occupation in interstate migration: a gravity measure for 209 occupations",
-   "kind": "Paper in progress",
-   "date": "Begun 2025 · in progress",
-   "plain": "How far does an employer have to look for a welder, a nurse or a software developer? I measure how quickly interstate moves into each occupation fall off with distance, and use it to show where out-of-state hires are likely to come from.",
-   "when": "",
-   "links": []
+   "kind": "Working paper",
+   "date": "Begun 2025 · working paper, March 2026, revised October 2026",
+   "ref": "AC-WP-2026-02 · Version 1.5",
+   "plain": "How far does an employer have to look for a welder, a nurse or a software developer? From 531,349 interstate movers in the American Community Survey, 2005 to 2024, I measure how quickly moves into each of 209 occupations fall off with distance. Markets are widest for graduates, with the elasticity running from −0.97 for movers without a high school diploma to −0.58 for holders of graduate degrees, and education and age account for most of the difference between occupations. After 2020, distance did not come to matter less for jobs that can be done remotely. For an employer recruiting out of state, the geography of migration common to all occupations is the best guide to where arrivals will come from, and knowing the occupation adds only about one percent per arrival.",
+   "when": "March 2026, revised October 2026",
+   "links": [
+    {
+     "label": "Download the paper",
+     "href": "/assets/papers/interstate-migration.pdf"
+    }
+   ],
+   "abs": "Employers who cannot fill jobs locally must know how far the labour market of each occupation extends, a question left open by published migration statistics, which describe persons. I build a measure of it, the distance elasticity of interstate moves into each of 209 occupations, from gravity models fitted with zeros to 531,349 movers in the American Community Survey for 2005 to 2024. The elasticity averages −0.77, about two thirds of its variance between occupations is real, and for major groups it hardly changes when movers are classified by the occupation of the previous year. I then put it to four uses. Markets are widest for graduates: the elasticity runs from −0.97 for movers without a high school diploma to −0.58 for holders of graduate degrees, and education and age account for 57 to 63 per cent of its variance between occupations net of sampling noise. After 2020, distance did not come to matter less for teleworkable occupations. For an employer recruiting from other states, the geography of migration common to all occupations gives the best out-of-sample forecast of where an occupation's arrivals come from, occupation-specific information adds about one per cent per arrival, and a rule with one parameter does as well as the best model, with occupations differing in how strongly arrivals come from places that specialise in them. Finally, workers leave states that specialise in their occupation somewhat less often, and arrivals spread across states about as incumbents do, though these, like every other estimate here, are descriptive.",
+   "download": "/assets/papers/interstate-migration.pdf",
+   "download_label": "Download"
   },
   {
    "id": "leaving",
    "area": "labor",
-   "k": "draft",
+   "k": "wp",
    "s": "Leaving work",
    "title": "Realized exits from the labor force by detailed occupation",
-   "kind": "Paper in progress",
-   "date": "Begun 2025 · in progress",
-   "plain": "Workforce plans build in an assumption about how many people will leave an occupation each year, usually a rate modeled on broad groups. Using the monthly labor force survey, I measure the realized rate, and the reasons for leaving, for each detailed occupation.",
-   "when": "",
-   "links": []
+   "kind": "Working paper",
+   "date": "Begun 2025 · working paper, November 2025, revised October 2026",
+   "plain": "Every workforce plan has to assume how many of an occupation’s people will leave work each year, and the figure it borrows is a rate the Bureau of Labor Statistics models on broad groups. From the monthly Current Population Survey I measure the realized rate, on the Bureau’s own definition and with the reason behind each exit, for 93 detailed occupations. Rates run from 1.4 per hundred for software developers to 9.5 for cashiers. Half of exits are retirements, while teachers, childcare workers and care aides leave at 37 to 51 percent above what their workforce implies. The retirement wave of the baby boom, by contrast, did not come: the aging of that generation implied a rise from 3.9 to 4.3 per hundred by the mid 2020s, yet the realized rate fell slightly, and an occupation’s own recent rate forecasts its exits at least as well as its age structure does.",
+   "when": "November 2025, revised October 2026",
+   "links": [
+    {
+     "label": "Download the paper",
+     "href": "/assets/papers/leaving-work.pdf"
+    }
+   ],
+   "abs": "A workforce plan has to assume how many of an occupation's people will leave work each year, and why. For the United States the published figure is a rate modelled on broad groups by the Bureau of Labor Statistics, and across detailed occupations no realised rate or reason for leaving exists. I build one for 93 detailed occupations from the monthly files of the Current Population Survey, on the Bureau's own definition of an exit and with the reason for each exit. On that definition 3.0 in a hundred people in the labour force exit, or 3.6 to 4.0 on the Bureau's annual scaling, close to the published 4.2, and across occupations the measure has a correlation of 0.90 with the published rates. I then put three questions to the measure. Realised rates run from 1.4 per hundred for software developers to 9.5 for cashiers, and the ninetieth percentile is three times the tenth. Half of exits are retirements, while teachers, childcare workers and care aides exit at 37 to 51 per cent above the rate their workforce implies. Notably, the ageing of the generation born from 1946 to 1964 implied a rise in the exit rate from 3.9 to 4.3 per hundred by the mid 2020s, yet the realised rate fell slightly, as exits at given ages fell under fifty five in roughly the same proportion as at fifty five to sixty four, a fall these data cannot assign to cohorts or to the labour market. On current rates the national rate is at or near its peak, and an occupation's own recent rate forecasts its exits at least as well as its age structure.",
+   "download": "/assets/papers/leaving-work.pdf",
+   "download_label": "Download"
   },
   {
    "id": "training",
    "area": "labor",
-   "k": "draft",
+   "k": "wp",
    "s": "Training outcomes",
    "title": "Outcomes after publicly funded training: new measures from public WIOA records",
-   "kind": "Paper in progress",
-   "date": "Begun 2026 · in progress",
-   "plain": "Public training statistics say whether trainees find work, but not what kind. From the public records of the federal training program, I measure whether trainees end up in the field they trained for, how good their jobs are, and how outcomes differ by the occupation trained for.",
-   "when": "",
-   "links": []
+   "kind": "Working paper",
+   "date": "Begun 2026 · working paper, February 2026, revised October 2026",
+   "plain": "Public training statistics say whether trainees find work and what they earn, but little about the kind of job they reach. From the public records of the Workforce Innovation and Opportunity Act, covering 706,348 people who left training from 2018 to 2023, I measure whether trainees end up in the field they trained for, how good their jobs are, and how reliably outcomes differ by the occupation trained for. Employed trainees work in their field 54 percent of the time, against 18 by chance. Completers are 15.7 points more likely than comparable untrained participants to hold work above the low-pay line in both the second and fourth quarters after exit, against 1.9 points for those who do not complete, and on-the-job training comes with employment 8 points higher than classroom training for the same occupation, partly because it begins with a hire, though all of these comparisons are descriptive.",
+   "when": "February 2026, revised October 2026",
+   "links": [
+    {
+     "label": "Download the paper",
+     "href": "/assets/papers/training-outcomes.pdf"
+    }
+   ],
+   "abs": "Official statistics on publicly funded training report employment and earnings after exit, but say little about the kind of job a trainee reaches, whether it is in the field trained for, or how reliably outcomes differ by training occupation. I build measures of these from the public records of the US Workforce Innovation and Opportunity Act, which follow earnings and industry for a year after exit. They are work in the field against a chance rate, a ladder of job quality on the OECD's low-pay line, the pay of the industry, and outcomes by training occupation shrunk for noise. From 2018 to 2023, 706,348 people left training, 78 per cent of those with a recorded status completed it, and heavy truck driving rose from 15 to 27 per cent of trainees. Employed trainees work in the field 54 per cent of the time against 18 by chance, and adjusted employment differs across training occupations with a standard deviation of 4.3 points that persists between periods. Completers are 15.7 points more likely than comparable untrained participants to be in work above the low-pay line that is held in the second and fourth quarters after exit (standard error 0.7), against 1.9 points (1.2) for non-completers. The gaps are similar in dollars across most groups and smaller for the highest earners before entry, for workers over 55 and for youth. On-the-job training comes with employment 8 points higher than classroom training for the same occupation, partly because it begins with a hire. In the years a local board trains about half as many people again as in its other years, its trainees are similar. Their gaps over comparable untrained participants of the same board and year are smaller among exits of 2018 and 2019, and no smaller among those of 2021 to 2023. All comparisons are descriptive.",
+   "download": "/assets/papers/training-outcomes.pdf",
+   "download_label": "Download"
   },
   {
    "id": "realpay",
    "area": "labor",
-   "k": "draft",
+   "k": "wp",
    "s": "Real pay",
    "title": "Real pay by occupation across the United States",
-   "kind": "Paper in progress",
-   "date": "Begun 2026 · in progress",
-   "plain": "A salary goes further in some states than in others. I combine pay for every occupation with state prices, weighted by what workers’ households actually spend, to show where each job pays best once the cost of living is counted.",
-   "when": "",
-   "links": []
+   "kind": "Working paper",
+   "date": "Begun 2026 · working paper, September 2026, revised October 2026",
+   "plain": "A salary goes further in some states than in others. I combine pay for about 800 occupations in every state, 2008 to 2024, with state prices weighted by what workers’ households actually spend, and because rents take about twice the weight in those budgets, prices differ across states 1.4 to 1.8 times as much as the all-items price parity shows. Once pay is in real terms, the state that pays an occupation best changes for 64 percent of occupations, and the real premium runs from 12 log points above the national level in North Dakota to 12 below in Florida. Turning to moves between states, those whose rents rose faster drew an increasingly high-paid mix of arrivals, while an occupation’s own pay gap between two states drew few extra movers.",
+   "when": "September 2026, revised October 2026",
+   "links": [
+    {
+     "label": "Download the paper",
+     "href": "/assets/papers/real-pay.pdf"
+    }
+   ],
+   "abs": "Pay by occupation and price levels are both published for every state, but they have not been combined into an annual measure of what each job actually pays once the cost of living is allowed for, and I build one here for about 800 detailed occupations in every state from 2008 to 2024. Occupational pay is divided by an index of the Bureau of Economic Analysis's price parities for goods, rents, utilities and other services, weighted by what households spend out of pocket in the Consumer Expenditure Survey at the household incomes of each occupation's workers in the American Community Survey. On this spending, prices differ across states 1.4 to 1.8 times as much as on the consumption the all-items parity is built for, because rents take about twice the weight in household budgets. Weighting by the household incomes of each occupation's workers, by contrast, changes the deflator of the lowest-paid fifth of occupations against the highest-paid by at most 1.2 per cent within a state. Once pay is put in real terms, the state that pays an occupation best changes for 64 per cent of occupations. In the first application, a map of real pay across states, the real premium runs from 12 log points above the national level in North Dakota to 12 below in Florida, with a correlation of only 0.10 with the nominal premium. In the second, states whose rents rose faster drew an increasingly high-paid mix of interstate arrivals, a pattern that follows each state's slow rent trend. In the third, an occupation's own pay gap between two states went with few additional movers: a gap 10 per cent wider went with about 2 per cent more, while a destination 10 per cent further away went with 7 per cent fewer.",
+   "download": "/assets/papers/real-pay.pdf",
+   "download_label": "Download"
   },
   {
    "id": "skillsdna",
