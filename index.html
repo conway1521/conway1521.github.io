@@ -40,13 +40,13 @@ title: null
     </div>
 
     <div class="prose prose--lg">
-      <p>I am an economist, and I work across the full arc of a problem: framing the research question, building the data, modeling it, and turning the result into a product people use. I have done each of these on its own, and all of them together.</p>
+      <p>I am an economist, and I work across the whole arc of a problem, from framing the research question and building the data to modeling it and turning the result into a product people use. I have done each of these stages on its own, and I have also run all of them together.</p>
 
-      <p>At <a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a> I built two digital twins of the labor market, live models with detailed forecasting. The first shows an employer its workforce gaps and needs by occupation and facility. The second extends that detail to a whole state, so training providers, community colleges, employers and policymakers can see the pipelines, on-ramps and skills at risk, and plan around them. I also built the data layer under both, which reconciles 220 sources, and an LLM system that maps any job title to the federal taxonomy.</p>
+      <p>At <a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a> I built two digital twins of the labor market, live models with detailed forecasting. The first shows an employer its workforce gaps and needs by occupation and facility, and the second carries that detail to a whole state, so that training providers, community colleges, employers and policymakers can see the pipelines, on-ramps and skills at risk and plan around them. Under both sits a data layer I built that reconciles 220 sources, along with an LLM system that maps any job title to the federal taxonomy.</p>
 
-      <p>My research spans labor economics, macroeconomics, economic development and, most recently, AI and skills. It includes a paper published in Oxford&rsquo;s <i>Social Macroeconomics</i> series and a growing series of working papers. Before Radius I spent three years at <a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, where I led the work behind Verizon&rsquo;s initiative to train and place 500,000 underrepresented people in quality careers, choosing the occupations and shaping the training with a team of three, and led one of the first national studies of AI job displacement. I now also run <a href="https://conway1521.github.io/ai-index/" target="_blank" rel="noopener">AI at Work</a>, a public index of AI use, jobs and training that updates with each data release.</p>
+      <p>My research spans labor economics, macroeconomics, economic development and, most recently, AI and skills, with a paper published in Oxford&rsquo;s <i>Social Macroeconomics</i> series and a growing set of working papers. Before Radius I spent three years at <a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, where I led the work behind Verizon&rsquo;s initiative to train and place 500,000 underrepresented people in quality careers, choosing the occupations and shaping the training with a team of three, and led one of the first national studies of AI job displacement. I now also run <a href="https://conway1521.github.io/ai-index/" target="_blank" rel="noopener">AI at Work</a>, a public index of AI use, jobs and training that updates with each data release.</p>
 
-      <p>I work mainly in Python, for product development and forecasting, and SQL, for databases on Supabase. I also have extensive experience in Julia for macroeconomic models, R for econometrics, and interactive dashboards built both in code and in Domo and Tableau.</p>
+      <p>I work mainly in Python, for product development and forecasting, and SQL, for databases on Supabase. I have also worked extensively in Julia for macroeconomic models, R for econometrics, and interactive dashboards built both in code and in Domo and Tableau.</p>
 
       <p>Outside work I build and play guitars, mix songs, and make olive oil.</p>
     </div>
@@ -103,7 +103,7 @@ title: null
     <h3 class="blockhead anchor" id="research">Research</h3>
 
     <div class="plate plate--page">
-      <p class="plate__purpose">See below my papers and research notes. Lines join interconnected pieces.</p>
+      <p class="plate__purpose">My papers and research notes are below, and the lines join pieces that are interconnected.</p>
 
       <div class="rgraph" id="rgraph" data-base="{{ '/' | relative_url }}">
         <svg viewBox="0 0 960 620" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Network of research papers and notes.">
@@ -210,7 +210,7 @@ title: null
           <p class="work__s">An interactive assessment of economic development across California's regions, built on indicators drawn from what mayors, community colleges, workforce boards and employers see on the ground.</p>
         </summary>
         <div class="work__body">
-          <p>It starts from what people in each region say decides whether a household can get ahead and stay there, and then checks which of those factors can be measured well enough to compare regions. It applies the three-pillar framework from my dissertation to California.</p>
+          <p>It applies the three-pillar framework from my dissertation to California, starting from what people in each region say decides whether a household can get ahead and stay there, and then checking which of those factors can be measured well enough to compare regions.</p>
           <div class="work__links"><a href="https://conway1521.github.io/NEDdashboard/" target="_blank" rel="noopener">Launch the dashboard</a></div>
         </div>
       </details>
@@ -229,7 +229,7 @@ title: null
     </div>
     </section>
     <section class="tab-panel" role="tabpanel" id="systems-platform" aria-labelledby="tab-systems-platform" hidden>
-    <p class="groupnote">I built these at Radius Intelligence, a workforce planning startup, in 2025 and 2026. The two digital twins are the products and the rest are the pieces they need, all running on a data lake of 220 sources and more than eight million observations. Their supply and demand models were the basis of two annual healthcare workforce analyses Radius produced for a state client. The code and data are private, so each page describes the approach with figures rebuilt from synthetic data.</p>
+    <p class="groupnote">I built these at Radius Intelligence, a workforce planning startup, in 2025 and 2026. The two digital twins are the products, and everything else here is a piece they need, all of it running on a data lake of 220 sources and more than eight million observations. Their supply and demand models were the basis of two annual healthcare workforce analyses Radius produced for a state client. The code and data are private, so each page describes the approach with figures rebuilt from synthetic data.</p>
     <div class="works">
 
       <details class="work">
@@ -257,7 +257,7 @@ title: null
       <details class="work">
         <summary>
           <div class="work__head"><span class="work__t">Occupation resolver</span><span class="work__tag">Machine learning, LLM systems, data engineering</span></div>
-          <p class="work__s">Employers name the same job a hundred ways. Until those titles are mapped to one taxonomy, there is no way to benchmark, forecast or compare across employers.</p>
+          <p class="work__s">Employers name the same job a hundred ways, and until those titles are mapped to one taxonomy there is no way to benchmark, forecast or compare across employers.</p>
         </summary>
         <div class="work__body">
           <p>The resolver handles any title through a ten-stage pipeline with three model layers, and both digital twins depend on it. On its first full run it took about 50,000 unique job titles from employer HR records and resolved two thirds of them, and because it keeps what it learns, a second run over the same titles resolved about four in five from memory alone.</p>
@@ -304,7 +304,7 @@ title: null
           <p class="work__s">The main measures of AI exposure disagree with each other, and claims about AI&rsquo;s effect on jobs have gotten ahead of what anyone can measure.</p>
         </summary>
         <div class="work__body">
-          <p>It is a calibrated production function in which every parameter is sourced and can be changed. A research paper on it is in progress.</p>
+          <p>It is a calibrated production function where every parameter is sourced and can be changed. A research paper on it is in progress.</p>
           <div class="work__links"><a href="{{ '/portfolio/skills-framework' | relative_url }}">How it works</a> <a href="{{ '/assets/papers/skills-dna.pdf' | relative_url }}">The paper</a></div>
         </div>
       </details>
@@ -322,7 +322,7 @@ title: null
 
     </div>
     <h4 class="subgroup__h">Extra problems</h4>
-    <p class="groupnote">These are smaller pieces from the same platform. Each one covers a separate data problem, the figure it produces, and how far it got. <a href="{{ '/portfolio/extra-problems' | relative_url }}">Read them</a>.</p>
+    <p class="groupnote">These are smaller pieces from the same platform, each covering a separate data problem, the figure it produces and how far it got. <a href="{{ '/portfolio/extra-problems' | relative_url }}">Read them</a>.</p>
     </section>
     <section class="tab-panel" role="tabpanel" id="systems-earlier" aria-labelledby="tab-systems-earlier" hidden>
     <div class="works">
