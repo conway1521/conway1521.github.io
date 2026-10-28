@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Workforce blueprints
-description: "How many workers a new facility needs and in which occupations, estimated per 100 workers from several public sources."
+description: "How many workers a new facility will require and in which occupations, estimated per 100 workers from several public sources."
 permalink: /portfolio/workforce-blueprints/
 ink_js: true
 ---
@@ -14,7 +14,7 @@ ink_js: true
       <span class="eyebrow">Derived from public sources</span>
     </div>
     <h1 class="display">Workforce blueprints</h1>
-    <p class="lede">The blueprint estimates how many workers a planned facility will need, in which occupations and on what schedule, before the facility exists. No single source answers this, so it is built from filings, industry and regulatory standards, and comparable sites. The worked example is semiconductor fabs, with nine facility types, each with its own staffing mix and hiring ramp.</p>
+    <p class="lede">The blueprint estimates how many workers a planned facility will require, in which occupations and on what schedule, before the facility exists. As no single source answers this, it is built from filings, industry and regulatory standards, and comparable sites. The worked example is semiconductor fabs, where there are nine facility types, each with its own staffing mix and hiring ramp.</p>
   </div>
   <div class="standfirst">Economics &middot; data science. This is the fourth demand layer of the labor market twin.</div>
 
@@ -24,7 +24,7 @@ ink_js: true
       <h2 class="secnum__h">The problem</h2>
     </div>
     <div class="prose prose--lg">
-      <p>When a new facility is planned, the region needs to know how many workers it will take, in which occupations, and on what schedule. Usually the facility does not exist yet and there is no HR data to study, so we know what it will produce but not how it will be staffed. That leaves industry alliances, staffing agencies and states unable to prepare the local workforce, or even to tell whether it is ready. The same question also runs the other way, asking what the ideal staffing should be under industry and regulatory standards, such as nurses per bed adjusted for illness and mortality, or technicians per tool in a fab. No single source answers either question. Announcements give the investment and a headline headcount, staffing statistics describe the existing industry and miss a leading-edge facility entirely, and filings show scale and timing but say nothing about composition. So the blueprint has to be built from several sources.</p>
+      <p>When a new facility is planned, the region has to know how many workers it will take, in which occupations and on what schedule. Usually the facility does not exist yet and there is no HR data to study, so its output is known but its staffing is not, which leaves industry alliances, staffing agencies and states unable to prepare the local workforce, or even to tell whether it is ready. The same question also runs the other way, asking what the ideal staffing should be under industry and regulatory standards, such as nurses per bed adjusted for illness and mortality, or technicians per tool in a fab. No single source answers either question. Announcements give the investment and a headline headcount, staffing statistics describe the existing industry and miss a leading-edge facility entirely, and filings show scale and timing but say nothing about composition, so the blueprint has to be pieced together from several sources.</p>
     </div>
   </div>
 
@@ -41,17 +41,17 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">02</span>Each source used where it is reliable</h3>
-        <p>Each source covers different dimensions. Staffing matrices show composition but miss the newest facilities. Postings show demand but over-represent high-turnover roles. Filings show scale and timing but not the mix, so they are left out of the composition estimate. Where estimates disagree, they are combined into a band with a stated range.</p>
+        <p>Each source covers different dimensions. Staffing matrices show composition but miss the newest facilities, postings show demand while over-representing high-turnover roles, and filings, which show scale and timing but not the mix, are left out of the composition estimate altogether. Where estimates disagree, they are combined into a band with a stated range.</p>
         <div class="disc">Economics &middot; data science</div>
       </div>
       <div class="grid2__item">
         <h3><span class="n">03</span>The hiring ramp over time</h3>
-        <p>Composition changes as a facility moves from planning to ramp-up, steady state and wind-down. Technicians are the largest group during ramp-up, and the engineering share peaks while tools are being installed. The staffing mix describes the steady state, and a blueprint that ignores the ramp misses the years when hiring is hardest.</p>
+        <p>Composition changes as a facility moves from planning to ramp-up, steady state and wind-down. Technicians are the largest group during ramp-up, and the engineering share peaks while tools are being installed. The staffing mix describes the steady state, but a blueprint that ignores the ramp misses the years when hiring is hardest.</p>
         <div class="disc">Economics</div>
       </div>
       <div class="grid2__item">
         <h3><span class="n">04</span>From facility to region</h3>
-        <p>Multiplying the blueprint by announced capacity gives forward need by occupation and quarter. This is the fourth demand estimate in the labor market twin, and the only one available before any job is posted.</p>
+        <p>Multiplying the blueprint by announced capacity gives forward need by occupation and quarter, the fourth demand estimate in the labor market twin and the only one available before any job is posted.</p>
         <div class="disc">Economics &middot; policy</div>
       </div>
     </div>
@@ -86,7 +86,7 @@ ink_js: true
       <span class="plate__title">Ramp</span>
       <span class="plate__hint">select a type or a job</span>
     </div>
-    <p class="plate__purpose">The workforce of one facility over its life. Band thickness is workers per line, and the total grows as the facility fills. There are nine facility types, each with its own staffing mix and ramp.</p>
+    <p class="plate__purpose">The workforce of one facility over its life, where band thickness is workers per line and the total grows as the facility fills. Each of the nine facility types has its own staffing mix and ramp.</p>
     <div class="ramp-chips__label">Facility type &middot; nine identified</div>
     <div class="ramp-chips" id="ramp-chips"></div>
     <div id="ramp-stream">
@@ -102,7 +102,7 @@ ink_js: true
     <div class="plate__head">
       <span class="plate__title">What each source can see</span>
     </div>
-    <p class="plate__purpose">No single source covers the whole blueprint. Each covers some dimensions and not others, and the staffing mix is built by combining them, using each source only where it has information.</p>
+    <p class="plate__purpose">Every source covers some dimensions of the blueprint and misses others, so the staffing mix is built by combining them and using each source only where it has information.</p>
     <div class="cov-head"><span></span><span>Mix</span><span>Scale</span><span>Timing</span><span>Frontier</span><span>Place</span></div>
     <div id="coverage" data-default="Filled means the source covers that dimension, hatched means partial coverage, and empty means none. Filings say nothing about the mix.">
       <div class="cov-row" data-note="Staffing matrices: the main source on composition. Detailed on the mix, out of date for the newest facilities, and no information on timing.">
@@ -136,7 +136,7 @@ ink_js: true
       <span class="plate__title">Derivation</span>
       <span class="plate__hint">the full audit trail</span>
     </div>
-    <p class="plate__purpose">The final per-100 share combines several sources. Each source with information on composition gives its own estimate, and the three estimates are combined into the number used in the staffing mix. Filings have no information on composition and are left out.</p>
+    <p class="plate__purpose">The final per-100 share combines several sources. Each source with information on composition gives its own estimate, and the three estimates are combined into the number used in the staffing mix, while filings, having no information on composition, are left out.</p>
     <div class="deriv-head"><span>Occupation (SOC)</span><span class="r">Staffing</span><span class="r">Postings</span><span class="r">Filings</span><span class="r">Trade</span><span class="r">Final /100</span></div>
     <div class="deriv-row"><span>Semiconductor Processing Techs <span class="rmuted">51-9141</span></span><span class="r">15.2</span><span class="r">12.8</span><span class="r rmuted">abstains</span><span class="r">17.0</span><span class="r"><strong>16.0</strong></span></div>
     <div class="deriv-row"><span>Industrial Engineers <span class="rmuted">17-2112</span></span><span class="r">7.1</span><span class="r">8.4</span><span class="r rmuted">abstains</span><span class="r">7.6</span><span class="r"><strong>7.6</strong></span></div>
@@ -189,7 +189,7 @@ ink_js: true
       <h2 class="secnum__h">Final state</h2>
     </div>
     <div class="prose">
-      <p>The blueprint method is built entirely from public sources, namely staffing matrices, filings, postings and trade announcements, and the staffing mix shown is a real derivation for a leading-edge logic fab. Nine facility types are identified, each with its own staffing mix and ramp. The facility scale shown here is illustrative, but the shares, and the rule of using each source only where it has information, come from the real work.</p>
+      <p>The blueprint method is built entirely from public sources, namely staffing matrices, filings, postings and trade announcements, and the staffing mix shown is a real derivation for a leading-edge logic fab. I identified nine facility types, each with its own staffing mix and ramp. The facility scale on this page is illustrative, but the shares, and the rule of using each source only where it has information, come from the real work.</p>
     </div>
     <a href="{{ '/#systems' | relative_url }}" class="backlink">&larr; Back to systems and tools</a>
   </div>

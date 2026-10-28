@@ -24,7 +24,7 @@ ink_js: true
       <h2 class="secnum__h">The problem</h2>
     </div>
     <div class="prose prose--lg">
-      <p>Employers name the same job a hundred ways, from "AmbFloat LPN / II" to "RN/Care Manager" and "Sr. Scrum Master (Remote, LOCALS)". Until those titles are mapped to one federal taxonomy, there is no way to benchmark, forecast or trace career transitions. There is also no ground truth to check against, since no labeled set says which code is correct. Everything after this stage depends on getting it right cheaply and reliably.</p>
+      <p>Employers name the same job a hundred ways, from "AmbFloat LPN / II" to "RN/Care Manager" and "Sr. Scrum Master (Remote, LOCALS)". Until those titles are mapped to one federal taxonomy, there is no way to benchmark, forecast or trace career transitions. There is also no ground truth to check against, as no labeled set says which code is correct, and yet everything after this stage depends on getting it right, cheaply and reliably.</p>
     </div>
   </div>
 
@@ -36,7 +36,7 @@ ink_js: true
     <div class="stages">
       <div class="grid2__item">
         <h3><span class="n">01</span>One job, a hundred names</h3>
-        <p>Raw titles carry shift tags, unit codes, seniority markers and location suffixes, which have to be removed before the title can be judged. The first stage strips and normalizes the input so that what remains describes the job.</p>
+        <p>Raw titles carry shift tags, unit codes, seniority markers and location suffixes, all of which have to come off before the title can be judged, so the first stage strips and normalizes the input until what remains describes the job.</p>
         <div class="disc">Information retrieval &middot; data engineering</div>
       </div>
       <div class="grid2__item">
@@ -46,12 +46,12 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">03</span>Three models, called in sequence</h3>
-        <p>An open-source embedding baseline handles most titles at no cost. A fine-tuned in-domain encoder handles the ambiguous middle. A local, tenant-isolated LLM decides the long tail of novel titles, marketing language and compound roles, with output constrained to JSON.</p>
+        <p>An open-source embedding baseline handles most titles at no cost, and a fine-tuned in-domain encoder takes the ambiguous middle. The long tail of novel titles, marketing language and compound roles goes to a local, tenant-isolated LLM, with its output constrained to JSON.</p>
         <div class="disc">Machine learning &middot; LLM systems</div>
       </div>
       <div class="grid2__item">
         <h3><span class="n">04</span>Labels without a labeled set</h3>
-        <p>With no gold standard to train on, a locally run LLM generates labels over normalized employer extracts, and those labels are then reviewed. That turns an unlabeled problem into a supervised one at scale, and the in-domain encoder is trained on the result.</p>
+        <p>With no gold standard to train on, a locally run LLM generates labels over normalized employer extracts, and those labels are then reviewed. In other words, an unlabeled problem becomes a supervised one at scale, and the in-domain encoder is trained on the result.</p>
         <div class="disc">LLM systems &middot; data engineering</div>
       </div>
     </div>
@@ -63,7 +63,7 @@ ink_js: true
       <span class="plate__title">Federal classification</span>
       <span class="plate__hint">type or pick</span>
     </div>
-    <p class="plate__purpose">Each title is resolved two ways at once. On the left, a clean employer role with its specialty, level, and grade. On the right, the federal occupation at O*NET 8-digit and SOC-6, with its family and subfamily.</p>
+    <p class="plate__purpose">Each title is resolved two ways at once, into a clean employer role with its specialty, level and grade on the left, and on the right into the federal occupation at O*NET 8-digit and SOC-6, with its family and subfamily.</p>
     <div class="resolve-row">
       <input id="resolve-input" class="ink-input" placeholder="Pick an example, then press Resolve" autocomplete="off">
       <button type="button" id="resolve-btn" class="ink-btn">Resolve</button>
@@ -85,7 +85,7 @@ ink_js: true
       <span class="plate__title">A sample, resolved</span>
       <span class="plate__hint">switch source &middot; scroll</span>
     </div>
-    <p class="plate__purpose">Two scrubbed samples run through the resolver. Each messy input is shown with the standard role and the federal occupation it maps to. Switch between the contributed employer panel and public postings.</p>
+    <p class="plate__purpose">Two scrubbed samples run through the resolver, each messy input shown with the standard role and the federal occupation it maps to. Switch between the contributed employer panel and public postings.</p>
     <div class="sample-tabs">
       <button type="button" class="sample-tab is-active" data-src="hris">Employer HRIS</button>
       <button type="button" class="sample-tab" data-src="post">LinkedIn postings</button>
@@ -161,7 +161,7 @@ ink_js: true
       <span class="plate__title">Resolution stages</span>
       <span class="plate__hint">each stage resolves more</span>
     </div>
-    <p class="plate__purpose">A batch of messy titles runs through ten stages. Each resolves what it can and passes the rest on. The bar fills as more of the batch is classified, reaching 99% before the last 1% goes to review.</p>
+    <p class="plate__purpose">A batch of messy titles runs through ten stages, each resolving what it can and passing the rest on. The bar fills as more of the batch is classified, reaching 99% before the last 1% goes to review.</p>
     <div id="resolution" data-default="The fill is the share resolved so far. The stages run from cheapest to most expensive. By adjudication 99% is classified, and the last 1% goes to human review.">
       <div class="res-row" data-note="Noise strip &middot; shift tags, req IDs, and location suffixes removed before anything is judged. Resolves nothing yet."><span class="res-row__num">01</span><span class="res-row__name">Noise strip</span><div class="res-row__track"><div class="res-row__fill" style="width:0%;"></div><div class="res-row__add" style="left:0%; width:0%;"></div></div><span class="res-row__pct">clean</span></div>
       <div class="res-row" data-note="Learnings cache &middot; 17,500+ confirmed mappings. A title that has been resolved before is not resolved again."><span class="res-row__num">02</span><span class="res-row__name">Learnings cache</span><div class="res-row__track"><div class="res-row__fill" style="width:0%;"></div><div class="res-row__add" style="left:0%; width:22%;"></div></div><span class="res-row__pct">22%</span></div>
@@ -202,7 +202,7 @@ ink_js: true
       <div class="tool-row"><span class="tool-row__name">Hugging Face</span><span class="tool-row__use">The fine-tuned in-domain encoder, trained on labeled employer-title pairs.</span></div>
       <div class="tool-row"><span class="tool-row__name">Ollama, Qwen</span><span class="tool-row__use">Local, tenant-isolated LLM adjudication for the long tail, with JSON-constrained output.</span></div>
       <div class="tool-row"><span class="tool-row__name">scikit-learn</span><span class="tool-row__use">The trained classifier calibrated on national posting data.</span></div>
-      <div class="tool-row"><span class="tool-row__name">pgvector</span><span class="tool-row__use">Nearest-neighbor search over embeddings inside Postgres.</span></div>
+      <div class="tool-row"><span class="tool-row__name">pgvector</span><span class="tool-row__use">Nearest-neighbor search over embeddings within Postgres.</span></div>
       <div class="tool-row"><span class="tool-row__name">fuzzywuzzy, Levenshtein</span><span class="tool-row__use">Substring and alternate-title matching in the cheap stages.</span></div>
       <div class="tool-row"><span class="tool-row__name">Supabase, Postgres</span><span class="tool-row__use">The learnings cache of confirmed mappings, so no title is resolved twice.</span></div>
     </div>
@@ -214,7 +214,7 @@ ink_js: true
       <h2 class="secnum__h">Final state</h2>
     </div>
     <div class="prose">
-      <p>The resolver above matches against a small synthetic sample. In production the same input runs the three model layers with the ten-stage cascade in front, over employer HRIS panels and public postings, with inference kept under tenant isolation. The evaluation numbers are from real held-out runs. Every code assigned to a title is traceable to the stage that produced it, and titles with no confident match are sent to review.</p>
+      <p>The resolver above matches against a small synthetic sample. In production the same input runs the three model layers with the ten-stage cascade in front, over employer HRIS panels and public postings, with inference kept under tenant isolation, and the evaluation numbers come from real held-out runs. Each code assigned to a title records the stage that produced it, and titles with no confident match are sent to review.</p>
     </div>
     <a href="{{ '/#systems' | relative_url }}" class="backlink">&larr; Back to systems and tools</a>
     <a href="{{ '/portfolio/employer-twin' | relative_url }}" class="backlink" style="margin-left:28px;">What this makes possible: employer digital twin &rarr;</a>

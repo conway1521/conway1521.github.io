@@ -14,7 +14,7 @@ ink_js: true
       <span class="eyebrow">Live across 50 states</span>
     </div>
     <h1 class="display">Market signals</h1>
-    <p class="lede">This system gathers fifteen kinds of early evidence on every state and occupation, grades each by how much it can be trusted, and combines them into two flags, each listing the evidence behind it.</p>
+    <p class="lede">Fifteen kinds of early evidence on every state and occupation, each graded by how far it can be trusted and then combined into two flags that list the evidence behind them.</p>
   </div>
   <div class="standfirst">Economics &middot; data science. Tens of thousands of live signal observations feed every downstream surface.</div>
 
@@ -24,7 +24,7 @@ ink_js: true
       <h2 class="secnum__h">The problem</h2>
     </div>
     <div class="prose prose--lg">
-      <p>Official statistics come out quarters late, and decisions often have to be made before then, so earlier evidence has to fill the gap. That includes job postings, layoff notices, unusual wage moves, federal awards and even the tone of regional economic reports. All of it is noisy and uneven and easy to over-read. The work is in grading how much each piece can be trusted and in combining the pieces.</p>
+      <p>Official statistics come out quarters late, and decisions often have to be made before then, so earlier evidence has to fill the gap: job postings, layoff notices, unusual wage moves, federal awards and even the tone of regional economic reports. All of it is noisy and uneven and easy to over-read. Most of the work goes into grading how much each piece can be trusted, and then into combining the pieces.</p>
     </div>
   </div>
 
@@ -41,7 +41,7 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">02</span>Tiered confidence</h3>
-        <p>A strong source can raise a flag by itself. Weaker sources only count when two of them point the same way. Unconfirmed signals are kept and labeled, because a rumor that is later confirmed is useful to have on record.</p>
+        <p>A strong source can raise a flag by itself, whereas weaker sources only count when two of them point the same way. Unconfirmed signals are kept and labeled, as a rumor that is later confirmed is useful to have on record.</p>
         <div class="disc">Economics &middot; data science</div>
       </div>
       <div class="grid2__item">
@@ -51,7 +51,7 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">04</span>Language as a data source</h3>
-        <p>Qualitative sources such as regional economic commentary and the trade press are read by an LLM using a fixed extraction schema. That turns the text into signals by state and occupation, like the statistics, at very little cost per release.</p>
+        <p>Qualitative sources such as regional economic commentary and the trade press are read by an LLM using a fixed extraction schema, which turns the text into signals by state and occupation, just like the statistics, at very little cost per release.</p>
         <div class="disc">LLM systems &middot; data science</div>
       </div>
     </div>
@@ -85,13 +85,13 @@ ink_js: true
       <span class="plate__title">From prose to a signal</span>
       <span class="plate__hint">switch the source</span>
     </div>
-    <p class="plate__purpose">The hardest sources to use are written text, such as a regional economic report, a press release or a layoff filing. An LLM reads each one using a fixed extraction schema and returns structured signals by state and occupation, like the statistics, each with the sentence it came from.</p>
+    <p class="plate__purpose">Written text is the hardest source to use, whether a regional economic report, a press release or a layoff filing. An LLM reads each one using a fixed extraction schema and returns structured signals by state and occupation, like the statistics, each with the sentence it came from.</p>
     <div class="obs-tabs" id="xtract-tabs"></div>
     <div class="xtract-grid">
       <div class="xtract-prose" id="xtract-prose"></div>
       <div class="xtract-fields" id="xtract-fields"></div>
     </div>
-    <div class="plate__caption">Illustrative extractions. The schema fixes the fields, the occupation resolves to a federal code, and the basis keeps every signal traceable to its source sentence.</div>
+    <div class="plate__caption">Illustrative extractions. The schema fixes the fields, the occupation resolves to a federal code, and the basis field keeps the source sentence attached to each signal.</div>
   </div>
 
   <!-- the two flags -->
@@ -130,7 +130,7 @@ ink_js: true
       <h2 class="secnum__h">Final state</h2>
     </div>
     <div class="prose">
-      <p>The system runs live across all fifty states, with tens of thousands of signal observations drawn from a larger base of source rows, each refreshed on its source's own schedule. It feeds the opportunity index, the state dashboards and the labor market twin. The signal types and confidence rules shown here are the production rules, and the example notes are illustrative.</p>
+      <p>The system runs live across all fifty states, with tens of thousands of signal observations drawn from a larger base of source rows, each refreshed on its source's own schedule, and it feeds the opportunity index, the state dashboards and the labor market twin. The signal types and confidence rules on this page are the production rules. The example notes are illustrative.</p>
     </div>
     <a href="{{ '/#systems' | relative_url }}" class="backlink">&larr; Back to systems and tools</a>
   </div>

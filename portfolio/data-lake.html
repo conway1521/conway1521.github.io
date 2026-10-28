@@ -14,7 +14,7 @@ ink_js: true
       <span class="eyebrow">Counts real &middot; refreshed automatically</span>
     </div>
     <h1 class="display">Data lake</h1>
-    <p class="lede">Every question in this portfolio needs several datasets at once. The lake reconciles 220 of them onto one federal crosswalk, and treats standardization as a product in its own right.</p>
+    <p class="lede">Every question in this portfolio requires several datasets at once, so the lake reconciles 220 of them onto one federal crosswalk and treats standardization as a product in its own right.</p>
   </div>
   <div class="standfirst">Data engineering &middot; data science. 220 datasets &middot; dozens of providers &middot; over a million contributors &middot; millions of records.</div>
 
@@ -24,7 +24,7 @@ ink_js: true
       <h2 class="secnum__h">The problem</h2>
     </div>
     <div class="prose prose--lg">
-      <p>Connecting datasets from across the labor market requires a crosswalk onto the federal taxonomy. Federal statistics, commercial postings, training records, credential rosters and employer files differ in units, level of detail, vintage and license, and they name occupations differently. The most valuable data, from employers, can only be added if the system protects their anonymity.</p>
+      <p>Connecting datasets from across the labor market requires a crosswalk onto the federal taxonomy, because federal statistics, commercial postings, training records, credential rosters and employer files differ in units, level of detail, vintage and license, and each names occupations its own way. The most valuable data comes from employers, and it can only be added if the system protects their anonymity.</p>
     </div>
   </div>
 
@@ -41,7 +41,7 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">02</span>Registry as a product</h3>
-        <p>Every dataset is tagged by readiness, lifecycle stage, geographic and time resolution, and provenance. The catalog is queryable and versioned, and it is the reference for what data exists, its quality, and how it was built. New work starts from it.</p>
+        <p>Every dataset is tagged by readiness, lifecycle stage, geographic and time resolution, and provenance. The catalog is queryable and versioned, and new work starts from it, as it is the reference for what data exists, how good it is and how it was built.</p>
         <div class="disc">Data engineering &middot; product</div>
       </div>
       <div class="grid2__item">
@@ -51,7 +51,7 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">04</span>Constantly checked</h3>
-        <p>Every change is checked against the documentation, and row counts are regenerated and committed daily. Missing or orphaned tables are flagged automatically, so the registry stays in line with the database it describes.</p>
+        <p>Each change is checked against the documentation, and row counts are regenerated and committed daily. Missing or orphaned tables get flagged automatically, which keeps the registry in line with the database it describes.</p>
         <div class="disc">Engineering</div>
       </div>
     </div>
@@ -101,7 +101,7 @@ ink_js: true
       <span class="plate__title">Librarian</span>
       <span class="plate__hint">ask in plain language</span>
     </div>
-    <p class="plate__purpose">You can ask the lake a question in plain words. It picks out the concepts and geography using a controlled vocabulary, then points to the datasets that can answer it, with live row counts. It uses no embeddings and generates no answers, so a query can only point to datasets that exist. The catalog metadata serves as the index, and any computation is handed to a separate analyst agent.</p>
+    <p class="plate__purpose">You can ask the lake a question in plain words, and it picks out the concepts and geography using a controlled vocabulary before pointing to the datasets that can answer it, with live row counts. It uses no embeddings and generates no answers, so a query can only ever land on datasets that exist. The catalog metadata is the index, and any computation is handed to a separate analyst agent.</p>
     <div class="lib-log" id="lib-log"></div>
     <div class="lib-sugg" id="lib-sugg"></div>
     <div class="lib-ask">
@@ -118,7 +118,7 @@ ink_js: true
     </div>
     <div class="tools">
       <div class="tool-row"><span class="tool-row__name">Python, pandas</span><span class="tool-row__use">Ingestion and the crosswalk build across 220 datasets.</span></div>
-      <div class="tool-row"><span class="tool-row__name">Supabase, Postgres, row-level security</span><span class="tool-row__use">Tenant isolation and the detailed panel as source of truth.</span></div>
+      <div class="tool-row"><span class="tool-row__name">Supabase, Postgres, row-level security</span><span class="tool-row__use">Tenant isolation, and the detailed panel that everything else reads from.</span></div>
       <div class="tool-row"><span class="tool-row__name">pgvector</span><span class="tool-row__use">Embedding search across the catalog.</span></div>
       <div class="tool-row"><span class="tool-row__name">k-anonymity floors</span><span class="tool-row__use">Suppression on benchmark cells below their floor.</span></div>
       <div class="tool-row"><span class="tool-row__name">Controlled vocabularies, the Radius Canon</span><span class="tool-row__use">The naming and calculation conventions all ingested data follows.</span></div>
@@ -132,7 +132,7 @@ ink_js: true
       <h2 class="secnum__h">Final state</h2>
     </div>
     <div class="prose">
-      <p>The lake holds 220 datasets from dozens of providers, covering over a million contributing institutions and respondents and millions of records. Users can explore their own data alongside everything related to it.</p>
+      <p>The lake holds 220 datasets from dozens of providers, covering over a million contributing institutions and respondents and millions of records, and users can explore their own data next to everything related to it.</p>
     </div>
     <a href="{{ '/#systems' | relative_url }}" class="backlink">&larr; Back to systems and tools</a>
     <a href="{{ '/#systems' | relative_url }}" class="backlink" style="margin-left:28px;">What this makes possible: both digital twins &rarr;</a>

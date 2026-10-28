@@ -24,7 +24,7 @@ ink_js: true
       <h2 class="secnum__h">The problem</h2>
     </div>
     <div class="prose prose--lg">
-      <p>The raw HR export is hard to use for any of this. It comes with hundreds of column variants, free-text titles, termination codes that differ by system, and transfers recorded as if people had quit. To convince a CFO or a board, the answers also have to be comparable to peers, linked to other datasets, and traceable back to the raw rows.</p>
+      <p>The raw HR export is hard to use for any of this. It comes with hundreds of column variants, free-text titles, termination codes that differ from one system to the next, and transfers recorded as if people had quit. And to convince a CFO or a board, the answers also have to be comparable to peers, linked to other datasets and tied back to the raw rows.</p>
     </div>
   </div>
 
@@ -36,7 +36,7 @@ ink_js: true
     <div class="stages">
       <div class="grid2__item">
         <h3><span class="n">01</span>Ingest anything</h3>
-        <p>Headcount, requisitions, hires, terminations, and contingent workers arrive in whatever shape the employer's system exports (which can differ for the same employer over time). Columns map by fuzzy match with confidence scores. Formats, types, and outliers are cleaned and flagged.</p>
+        <p>Headcount, requisitions, hires, terminations, and contingent workers arrive in whatever shape the employer's system exports (which can differ for the same employer over time). Columns map by fuzzy match with confidence scores, and formats, types and outliers are cleaned and flagged.</p>
         <div class="disc">Data engineering &middot; product</div>
       </div>
       <div class="grid2__item">
@@ -46,12 +46,12 @@ ink_js: true
       </div>
       <div class="grid2__item">
         <h3><span class="n">03</span>Status quo analysis</h3>
-        <p>Survival curves and cohort retention for who stays and who leaves, seasonal decomposition to separate recurring patterns from real trends. Results are compared with anonymized peer benchmarks for context.</p>
+        <p>Survival curves and cohort retention show who stays and who leaves, and a seasonal decomposition separates recurring patterns from real trends. For context, results are set against anonymized peer benchmarks.</p>
         <div class="disc">Econometrics &middot; data science</div>
       </div>
       <div class="grid2__item">
         <h3><span class="n">04</span>Project, then intervene</h3>
-        <p>Forecasting methods are chosen by data depth, and every projection carries its confidence band. Market conditions are decomposed from employer-specific effects, and each candidate intervention has a literature-derived range.</p>
+        <p>The forecasting method depends on how deep the data goes, and every projection carries its confidence band. Market conditions are pulled apart from employer-specific effects, and each candidate intervention comes with a range taken from the literature.</p>
         <div class="disc">Econometrics &middot; economics &middot; product</div>
       </div>
     </div>
@@ -60,7 +60,7 @@ ink_js: true
   <!-- live figure: the console -->
   <div class="plate" style="max-width:720px;">
     <div class="plate__head">
-      <span class="plate__title">Console, end to end</span>
+      <span class="plate__title">Console, upload to scenario</span>
       <span class="plate__hint">click to run</span>
     </div>
     <p class="plate__purpose">One employer's own data, taken from upload through to scenario.</p>
@@ -86,7 +86,7 @@ ink_js: true
       <span class="plate__title">Illustrative outputs</span>
       <span class="plate__hint">run the pipeline above</span>
     </div>
-    <p class="plate__purpose">A few pieces of the dashboard that the code produces, for an illustrative four-site Arizona employer. Selecting a facility refocuses the role table at the bottom to that site. Toggle the local supply layer to bring in the training and staffing inventories.</p>
+    <p class="plate__purpose">A few pieces of the dashboard the code produces, for an illustrative four-site Arizona employer. Select a facility and the role table at the bottom refocuses on that site, or toggle the local supply layer to bring in the training and staffing inventories.</p>
     <div class="fac-layout">
       <div>
         <div class="fac-map" id="fac-map">
@@ -125,7 +125,7 @@ ink_js: true
       <span class="plate__title">Accounting identity</span>
       <span class="plate__hint">stocks and flows</span>
     </div>
-    <p class="plate__purpose">Supply is modeled as stocks and flows. Every projection has to satisfy this identity, so every term in it has to be measured.</p>
+    <p class="plate__purpose">Supply is modeled as stocks and flows, and as every projection has to satisfy this identity, each term in it has to be measured.</p>
     <div class="identity">stock<sub>t+1</sub> = stock<sub>t</sub> + entrants &minus; exits<br><span class="soft">+ inflow &minus; outflow</span></div>
     <div class="correction-row"><span style="font-size:13px; color:var(--muted);">Raw HRIS termination rate</span><span class="struck" style="font-size:15px;">19.0%</span></div>
     <div class="correction-row"><span style="font-size:13px;">True exit rate, transfers removed</span><span style="font-size:15px; font-weight:600;">4.29%</span></div>
@@ -136,7 +136,7 @@ ink_js: true
     <div class="plate__head">
       <span class="plate__title">Employment hierarchy</span>
     </div>
-    <p class="plate__purpose">Manager IDs in the raw export encode a reporting tree. The digital twin can reconstruct this into levels with headcount and spans of control, so turnover can also be read by level and along internal career paths.</p>
+    <p class="plate__purpose">Manager IDs in the raw export encode a reporting tree, which the digital twin can rebuild into levels with headcount and spans of control, so turnover can also be read by level and along internal career paths.</p>
     <div class="hier-scroll">
       <div class="hier-canvas" id="hier-canvas"></div>
     </div>
@@ -167,7 +167,7 @@ ink_js: true
       <h2 class="secnum__h">Final state</h2>
     </div>
     <div class="prose">
-      <p>The pipeline runs in production on employer panels, with the same stages the console shows, on real headcount, requisition, hire and termination data behind row-level security. The run above uses synthetic data so it can be shared. Outputs are meant to be checked against published benchmarks. For example, the modeled time to close for high-volume clinical roles matches the national benchmark for comparable positions to the day.</p>
+      <p>The pipeline runs in production on employer panels, with the same stages the console shows, on real headcount, requisition, hire and termination data behind row-level security, and the run above uses synthetic data so it can be shared. Outputs are meant to be checked against published benchmarks. For instance, the modeled time to close for high-volume clinical roles matches the national benchmark for comparable positions to the day.</p>
     </div>
     <a href="{{ '/#systems' | relative_url }}" class="backlink">&larr; Back to systems and tools</a>
   </div>

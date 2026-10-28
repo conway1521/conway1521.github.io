@@ -13,7 +13,7 @@ permalink: /portfolio/extra-problems/
       <span class="eyebrow">Illustrative &middot; synthetic data</span>
     </div>
     <h1 class="display">Extra problems I solved</h1>
-    <p class="lede">These are smaller pieces from the same platform. Each one sets out a separate data problem, the figure it produces, how it is solved, and the tools behind it. Figures are illustrative and use synthetic data.</p>
+    <p class="lede">Smaller pieces from the same platform, each one a separate data problem with the figure it produces, how I solved it and the tools behind it. The figures are illustrative and use synthetic data.</p>
   </div>
 
   <!-- 01 peer benchmark -->
@@ -28,7 +28,7 @@ permalink: /portfolio/extra-problems/
       <div class="pb-row"><span class="pb-row__name">Medical Assistant</span><div class="pb-track"><div class="pb-range" style="left:40%; width:35%;"></div><div class="pb-med" style="left:59%;"></div><div class="pb-dot" style="left:49%;"></div></div><span class="pb-val">4.9%</span></div>
       <div class="pb-legend"><span><b></b> this employer</span><span><i></i> peer range</span><span>| peer median</span></div>
     </div>
-    <p class="xp__p"><strong>The approach.</strong> Because every title resolves to a federal code, an employer can be compared with similar employers in the same occupation. The bar is the peer range, the tick is the median and the dot is this employer. Surgical Technologist stands out and is worth a conversation, while Medical Assistant does better than peers. Benchmarks are built under k-anonymity, so a cell with too few employers is withheld.</p>
+    <p class="xp__p"><strong>The approach.</strong> Because every title resolves to a federal code, an employer can be compared with similar employers in the same occupation. The bar is the peer range, the tick is the median and the dot is this employer. Surgical Technologist stands out as worth a conversation, and Medical Assistant does better than its peers. Benchmarks are built under k-anonymity, so a cell with too few employers is withheld.</p>
     <div class="xp__stack"><strong>Stack</strong> Python &middot; the occupation resolver &middot; Supabase with k-anonymity floors</div>
   </div>
 
@@ -45,7 +45,7 @@ permalink: /portfolio/extra-problems/
         <div class="hf-row"><span class="hf-row__name">Aya Healthcare (agency)</span><span class="hf-row__meta">Travel RN &middot; 29-1141</span><span class="hf-row__n">~9k placements/yr</span></div>
       </div>
     </div>
-    <p class="xp__p"><strong>The approach.</strong> Supply is shown as places you can contact, with 35,000 training providers mapped by occupation pipeline and 8,000 staffing agencies mapped by federal code, each with a program, a volume, a distance and a contact. Each vacancy points to the specific providers and agencies that could fill it.</p>
+    <p class="xp__p"><strong>The approach.</strong> Supply is shown as places you can contact, with 35,000 training providers mapped by occupation pipeline and 8,000 staffing agencies mapped by federal code, each with a program, a volume, a distance and a contact, so a vacancy points to the specific providers and agencies that could fill it.</p>
     <div class="xp__stack"><strong>Stack</strong> Python &middot; geocoding &middot; the occupation resolver &middot; Supabase</div>
   </div>
 
@@ -53,7 +53,7 @@ permalink: /portfolio/extra-problems/
   <div class="xp">
     <h3 class="xp__title">Which moves from a job are worth backing?</h3>
     <div class="xp__disc">Career transitions</div>
-    <p class="xp__p"><strong>The problem.</strong> Career advice is full of moves that sound plausible but fail in practice, because of a licensing requirement, a pay cut or no training nearby. A worker or a workforce board needs moves that clear all three.</p>
+    <p class="xp__p"><strong>The problem.</strong> Career advice is full of moves that sound plausible but fail in practice, because of a licensing requirement, a pay cut or no training nearby. A worker or a workforce board requires moves that clear all three.</p>
     <div class="xp__fig">
       <div class="xp__cap" style="margin:0 0 6px;">From Nurse Aide</div>
       <div class="tr-row"><span class="tr-mark tr-mark--yes"></span><div><div class="tr-name">Licensed Practical Nurse</div><div class="tr-note">bridge program, 12 to 18 months, served locally</div></div><span class="tr-delta">+34%</span></div>
@@ -61,7 +61,7 @@ permalink: /portfolio/extra-problems/
       <div class="tr-row"><span class="tr-mark tr-mark--yes"></span><div><div class="tr-name">Phlebotomist</div><div class="tr-note">certificate, weeks not years</div></div><span class="tr-delta">+9%</span></div>
       <div class="tr-row"><span class="tr-mark tr-mark--no"></span><div><div class="tr-name">Registered Nurse</div><div class="tr-note">degree-gated, two years, high wage but blocked short-term</div></div><span class="tr-delta">+118%</span></div>
     </div>
-    <p class="xp__p"><strong>The approach.</strong> From any occupation, the model finds moves that raise pay, need at most a credential, and already have a training pipeline nearby. Filled steps can be recommended now. Hollow steps require a degree and are flagged, so no one is sent on a two-year path presented as a lateral move.</p>
+    <p class="xp__p"><strong>The approach.</strong> From any occupation, the model finds moves that raise pay, require at most a credential and already have a training pipeline nearby. Filled steps can be recommended now, whereas hollow steps require a degree and are flagged, so no one is sent down a two-year path dressed up as a lateral move.</p>
     <div class="xp__stack"><strong>Stack</strong> Python &middot; skill-proximity index &middot; credential and licensing gates &middot; OEWS wages</div>
   </div>
 
@@ -69,7 +69,7 @@ permalink: /portfolio/extra-problems/
   <div class="xp">
     <h3 class="xp__title">What is an occupation made of?</h3>
     <div class="xp__disc">The composition</div>
-    <p class="xp__p"><strong>The problem.</strong> To compare occupations or plan reskilling, a job title tells you very little. You need the skills and activities behind it, weighted by how central each is to the role, to measure how far apart two jobs are and how exposed each one is.</p>
+    <p class="xp__p"><strong>The problem.</strong> To compare occupations or plan reskilling, a job title tells you very little, and measuring how far apart two jobs are, or how exposed each one is, requires the skills and activities behind the title, weighted by how central each is to the role.</p>
     <div class="xp__fig">
       <div class="xp__cap" style="margin:0 0 8px;">Registered Nurse, by learned weight</div>
       <div class="comp-row"><span class="comp-row__name">Assisting and caring for others</span><div class="comp-bar comp-fill" style="width:93%;"></div><span class="comp-val">.93</span></div>
@@ -78,7 +78,7 @@ permalink: /portfolio/extra-problems/
       <div class="comp-row"><span class="comp-row__name">Getting information</span><div class="comp-bar comp-soft" style="width:68%;"></div><span class="comp-val">.68</span></div>
       <div class="comp-row"><span class="comp-row__name">Coordinating the work of others</span><div class="comp-bar comp-soft" style="width:55%;"></div><span class="comp-val">.55</span></div>
     </div>
-    <p class="xp__p"><strong>The approach.</strong> Each occupation is broken down into its skills and work activities, with learned weights. A filled bar marks a defining component of the job and a soft bar marks a contributing one. Distance, overlap and AI exposure are all measured from this breakdown.</p>
+    <p class="xp__p"><strong>The approach.</strong> Each occupation is broken down into its skills and work activities, with learned weights. A filled bar marks a defining component of the job (a soft bar, a contributing one), and distance, overlap and AI exposure are all measured from this breakdown.</p>
     <div class="xp__stack"><strong>Stack</strong> Python &middot; O*NET task, skill, and activity profiles &middot; the task-based engine</div>
   </div>
 
@@ -110,7 +110,7 @@ permalink: /portfolio/extra-problems/
         <text x="206" y="200" font-family="system-ui" font-size="11" fill="#8B8B86" text-anchor="middle">Support</text>
       </svg>
     </div>
-    <p class="xp__p"><strong>The approach.</strong> 798,000 occupation-pair similarities place every job on one map, where distance reflects how much two jobs share. The clusters come out of the data and are not assigned by hand. The same map is used for career transitions, substitution in shortages, and the adjacent-population supply in the labor market twin.</p>
+    <p class="xp__p"><strong>The approach.</strong> 798,000 occupation-pair similarities place every job on one map, where distance reflects how much two jobs share. The clusters come out of the data and are not assigned by hand. I use the same map for career transitions, for substitution in shortages and for the adjacent-population supply in the labor market twin.</p>
     <div class="xp__stack"><strong>Stack</strong> Python &middot; sentence-transformer embeddings &middot; skill-proximity index &middot; Supabase with pgvector</div>
   </div>
 
