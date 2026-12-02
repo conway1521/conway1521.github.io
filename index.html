@@ -40,15 +40,9 @@ title: null
     </div>
 
     <div class="prose prose--lg">
-      <p>I am an economist, and I work across the whole arc of a problem, from framing the research question and building the data to modeling it and turning the result into a product people use. I have done each of these stages on its own, and I have also run all of them together.</p>
+      <p>I am an economist. At <a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a> I built a digital twin of the labor market for workforce planning, and when the product needed a number nobody had measured, I did the research myself, which is where most of my working papers come from. Alongside that I am finishing a PhD at Paris 8 on resilient regional economies, which grew out of my Oxford work on wellbeing in macroeconomic models.</p>
 
-      <p>At <a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a> I built two digital twins of the labor market, live models with detailed forecasting. The first shows an employer its workforce gaps and needs by occupation and facility, and the second carries that detail to a whole state, so that training providers, community colleges, employers and policymakers can see the pipelines, on-ramps and skills at risk and plan around them. Under both sits a data layer I built that reconciles 220 sources, along with an LLM system that maps any job title to the federal taxonomy.</p>
-
-      <p>My research spans labor economics, macroeconomics, economic development and, most recently, AI and skills, with a paper published in Oxford&rsquo;s <i>Social Macroeconomics</i> series and a growing set of working papers. Before Radius I spent three years at <a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, where I led the work behind Verizon&rsquo;s initiative to train and place 500,000 underrepresented people in quality careers, choosing the occupations and shaping the training with a team of three, and led one of the first national studies of AI job displacement. I now also run <a href="https://conway1521.github.io/ai-index/" target="_blank" rel="noopener">AI at Work</a>, a public index of AI use, jobs and training that updates with each data release.</p>
-
-      <p>I work mainly in Python, for product development and forecasting, and SQL, for databases on Supabase. I have also worked extensively in Julia for macroeconomic models, R for econometrics, and interactive dashboards built both in code and in Domo and Tableau.</p>
-
-      <p>Outside work I build and play guitars, mix songs, and make olive oil.</p>
+      <p>Before Radius I spent three years at <a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, where I led the work behind Verizon&rsquo;s initiative to train and place 500,000 underrepresented people in quality careers and one of the first national studies of AI job displacement. I work mainly in Python and SQL, with Julia for macroeconomic models and R for econometrics. Outside work I build and play guitars, mix songs, and make olive oil.</p>
     </div>
   </section>
 
@@ -59,49 +53,93 @@ title: null
       <h2 class="sechead__h">Work</h2>
     </div>
 
-    <h3 class="blockhead anchor" id="roles">Roles</h3>
-    <div class="roles">
-      <div class="role-row">
-        <div>
-          <div class="role-row__t">Head of data science and engineering, now advisory</div>
-          <div class="role-row__o"><a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a>, San Francisco</div>
+    <h3 class="blockhead anchor" id="systems">What I build</h3>
+    <div class="works">
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Labor market digital twin</span><span class="work__tag">Radius Intelligence, 2025&ndash;2026</span></div>
+          <p class="work__s">A single platform for workforce planning that adapts to the client. An employer forecasts turnover and hiring by occupation and facility from its own HR data, and a state sees the gap between supply and demand for each occupation and the training pipelines behind it.</p>
+        </summary>
+        <div class="work__body">
+          <p>Underneath is one model of each occupation&rsquo;s stocks and flows, built on anonymized HR records from hundreds of healthcare employers and joined to IPEDS, RAPIDS, CareerOneStop and state licensing boards. Its supply and demand models were the basis of two annual healthcare workforce analyses for a state client. The code and data are private, so the pages linked here describe the approach with figures rebuilt from synthetic data.</p>
+          <div class="work__links"><a href="{{ '/portfolio/employer-twin' | relative_url }}">The employer view</a> <a href="{{ '/portfolio/labor-market-twin' | relative_url }}">The state view</a></div>
         </div>
-        <div class="role-row__d">May 2025 &ndash; present</div>
-      </div>
-      <div class="role-row">
-        <div>
-          <div class="role-row__t">Senior manager</div>
-          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Occupation resolver and data lake</span><span class="work__tag">Radius Intelligence, 2025&ndash;2026</span></div>
+          <p class="work__s">Employers name the same job a hundred ways, and the twin can neither benchmark nor forecast until each title is mapped to the federal taxonomy.</p>
+        </summary>
+        <div class="work__body">
+          <p>The resolver handles any title through ten stages and three model layers, one of them an LLM, and it keeps what it learns. On its first full run it resolved two thirds of about 50,000 unique titles from employer HR records, and a second run over the same titles resolved about four in five from memory alone. It sits on a data lake that reconciles 220 sources, more than eight million observations, to one occupational and geographic taxonomy.</p>
+          <div class="work__links"><a href="{{ '/portfolio/occupation-resolver' | relative_url }}">The resolver</a> <a href="{{ '/portfolio/data-lake' | relative_url }}">The data lake</a></div>
         </div>
-        <div class="role-row__d">Apr 2024 &ndash; Apr 2025</div>
-      </div>
-      <div class="role-row">
-        <div>
-          <div class="role-row__t">Program manager, inclusive regional economic development</div>
-          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Stock/Flow</span><span class="work__tag">In progress</span></div>
+          <p class="work__s">A model of the US labor market built occupation by occupation, in which every inflow and outflow has to balance and every number can be traced back to its source.</p>
+        </summary>
+        <div class="work__body">
+          <p>It builds on the occupational flow account and the papers on exits and training below, and it is meant to be read as well as run, so that a planner can see why a projection says what it says.</p>
+          <div class="work__links"></div>
         </div>
-        <div class="role-row__d">Jan 2022 &ndash; Apr 2024</div>
-      </div>
-      <div class="role-row">
-        <div>
-          <div class="role-row__t">Research assistant, then research intern</div>
-          <div class="role-row__o">OFCE and Banque de France, Paris</div>
+      </details>
+    </div>
+    <p class="groupnote">Other pieces of the platform: <a href="{{ '/portfolio/workforce-blueprints' | relative_url }}">workforce blueprints</a> for new facilities, <a href="{{ '/portfolio/opportunity-levers' | relative_url }}">occupational opportunity scoring</a>, <a href="{{ '/portfolio/market-signals' | relative_url }}">market signals</a>, a <a href="{{ '/portfolio/skills-framework' | relative_url }}">task-based labor market</a>, and a set of <a href="{{ '/portfolio/extra-problems' | relative_url }}">smaller data problems</a>.</p>
+
+    <h3 class="blockhead anchor" id="research">Research behind it</h3>
+    <p class="groupnote">Most of these began as a number the platform needed and could not find. The full list, with notes and drafts, is below them.</p>
+    <div class="works">
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">An occupational flow account for the United States, 2009 to 2025</span><span class="work__tag">Working paper, 2025</span></div>
+          <p class="work__s">A fifth of recent records in the March CPS are filled in from a donor, and those records supply nearly three quarters of the occupation changes the files show. I rebuild the count on respondents alone for 214 occupations, with the full matrix of where each occupation&rsquo;s workers come from and go.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/occupational-flows.pdf' | relative_url }}">Read the paper</a></div>
         </div>
-        <div class="role-row__d">2019, 2021 &ndash; 2022</div>
-      </div>
-      <div class="role-row">
-        <div>
-          <div class="role-row__t">Graduate teaching assistant and external grader</div>
-          <div class="role-row__o">Sciences Po School of Public Affairs, INSEAD, Northwestern exchange</div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Realized exits from the labor force by detailed occupation</span><span class="work__tag">Working paper, 2025</span></div>
+          <p class="work__s">Every workforce plan assumes how many of an occupation&rsquo;s people will leave work each year. I measure the realized rate for 93 detailed occupations, which runs from 1.4 per hundred for software developers to 9.5 for cashiers.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/leaving-work.pdf' | relative_url }}">Read the paper</a></div>
         </div>
-        <div class="role-row__d">2020 &ndash; present</div>
-      </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Outcomes after publicly funded training</span><span class="work__tag">Working paper, 2026</span></div>
+          <p class="work__s">From the public WIOA records of 706,348 people who left training between 2018 and 2023, employed trainees work in the field they trained for 54 percent of the time, against 18 by chance.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/training-outcomes.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Real pay by occupation across the United States</span><span class="work__tag">Working paper, 2026</span></div>
+          <p class="work__s">With state prices weighted by what workers&rsquo; households actually spend, rents count about twice as much, and the state that pays an occupation best changes for 64 percent of occupations.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/real-pay.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">AI exposure at three levels</span><span class="work__tag">Working paper, 2026</span></div>
+          <p class="work__s">Pay, tasks and skills describe the same wage bill, and once each published AI exposure score is placed at the level where it was collected, the capability measures appear to be a single construct. Through 2025, no skill group has moved beyond its normal year-to-year variation.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/skills-dna.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
     </div>
 
-    <!-- ---------------- research graph ---------------- -->
-
-    <h3 class="blockhead anchor" id="research">Research</h3>
-
+    <details class="secfold">
+    <summary class="blockhead anchor" id="allresearch">All research</summary>
     <div class="plate plate--page">
       <p class="plate__purpose">My papers and research notes are below, and the lines join pieces that are interconnected.</p>
 
@@ -166,165 +204,55 @@ title: null
       <noscript><style>.prog-panel[hidden] { display: block; }</style></noscript>
     </div>
 
-    <!-- ---------------- built ---------------- -->
+    </details>
 
-    <details class="secfold" open>
-    <summary class="blockhead anchor" id="systems">Systems and tools</summary>
-
-    <div class="nest">
-
-    <div class="tabset" data-tabset="systems">
-    <div class="tabs" role="tablist" aria-label="Systems and tools">
-      <button type="button" class="tab" role="tab" id="tab-systems-live" data-key="live" aria-controls="systems-live" aria-selected="true" tabindex="0">Live</button>
-      <button type="button" class="tab" role="tab" id="tab-systems-platform" data-key="platform" aria-controls="systems-platform" aria-selected="false" tabindex="-1">The Radius platform</button>
-      <button type="button" class="tab" role="tab" id="tab-systems-earlier" data-key="earlier" aria-controls="systems-earlier" aria-selected="false" tabindex="-1">Earlier work</button>
-    </div>
-    <section class="tab-panel" role="tabpanel" id="systems-live" aria-labelledby="tab-systems-live">
+    <h3 class="blockhead anchor" id="phd">Wellbeing and regional resilience</h3>
+    <p class="groupnote">My PhD asks why some regions get through shocks and others do not, with wellbeing counted more widely than income. It began with my MPhil thesis at Sciences Po, published in Oxford&rsquo;s <i>Social Macroeconomics</i> series.</p>
     <div class="works">
-
       <details class="work">
         <summary>
-          <div class="work__head"><span class="work__t">AI at Work</span><span class="work__tag">Economics, AI, live</span></div>
-          <p class="work__s">Is AI changing American work yet? No single dataset can say, so AI at Work reads public sources side by side in three indices, on use, jobs and training, which update as new releases come out.</p>
+          <div class="work__head"><span class="work__t">Wellbeing and macroeconomics: a SAGE approach</span><span class="work__tag">Oxford Social Macroeconomics series, 2021</span></div>
+          <p class="work__s">In the SAGE model a household manages its means and its needs within an economy, a web of social relationships and a physical place, so the support people draw on in a crisis sits inside the model. A recovery that restores income while leaving social ties damaged does not count as a full one.</p>
         </summary>
         <div class="work__body">
-          <p>Use measures how much of the country&rsquo;s paid work involves tasks people already bring to AI, from the Anthropic Economic Index and OpenAI Signals set against BLS wages. Jobs asks whether pay, the mix of jobs and what job ads ask for have changed more than in ordinary years. Training follows what students choose to study and whether young workers still get the jobs most exposed to AI. In the latest build, tasks people use Claude for make up 23 percent of US wages, pay has not moved more than usual, and job ads turned away from tasks AI can do between 2020 and 2022, before ChatGPT, with no further drop at its release.</p>
-          <div class="work__links"><a href="https://conway1521.github.io/ai-index/" target="_blank" rel="noopener">Open AI at Work</a></div>
+          <p>The interactive version lets you change the parameters and watch a household through a shock. It is forthcoming on QuantEcon, the open source project for quantitative economics founded by Thomas Sargent and John Stachurski.</p>
+          <div class="work__links"><a href="{{ '/assets/papers/wellbeing-macroeconomics.pdf' | relative_url }}">Read the paper</a> <a href="https://conway1521.github.io/sage-bewley/" target="_blank" rel="noopener">Launch the explorer</a></div>
         </div>
       </details>
-
       <details class="work">
         <summary>
-          <div class="work__head"><span class="work__t">Open Inequality Atlas</span><span class="work__tag">Open data, live</span></div>
-          <p class="work__s">Inequality is usually quoted as a single number, the income Gini, largely because the World Bank publishes it most often. It measures what people are paid, but whether a family can buy a house or get through a lost job depends more on what they own.</p>
+          <div class="work__head"><span class="work__t">SAGE, version 2</span><span class="work__tag">In progress</span></div>
+          <p class="work__s">Version 2 makes the model quarterly, with unemployment durations, benefit profiles and job search, and calibrates it to France, Germany and Italy. A version with housing as a second asset is being built.</p>
         </summary>
         <div class="work__body">
-          <p>The Atlas puts wealth next to income, and the two rankings often disagree. A country can have one of the most even income distributions in the world and a more uneven wealth distribution than Britain. Wealth data is harder to put together. The series combines the World Inequality Database, the ECB household survey, the Luxembourg Wealth Study, the US Survey of Consumer Finances and the Federal Reserve&rsquo;s Distributional Financial Accounts, and each row is tagged by source priority and comparability tier. The Atlas also covers income, life expectancy, life satisfaction and poverty, and a US layer goes down to the commuting zone.</p>
-          <div class="work__links"><a href="https://conway1521.github.io/open-inequality-atlas/" target="_blank" rel="noopener">Launch the Atlas</a></div>
+          <div class="work__links"></div>
         </div>
       </details>
-
       <details class="work">
         <summary>
-          <div class="work__head"><span class="work__t">NED dashboard, California regional analysis</span><span class="work__tag">Economics, policy, live</span></div>
-          <p class="work__s">An interactive assessment of economic development across California's regions, built on indicators drawn from what mayors, community colleges, workforce boards and employers see on the ground.</p>
+          <div class="work__head"><span class="work__t">Regional development ecosystems</span><span class="work__tag">Working papers, 2024&ndash;2026</span></div>
+          <p class="work__s">Three papers build a framework of place, people and economy and then fit its dynamics to 210 European regions over 24 years. A region&rsquo;s level is set mostly by its country, and less than half of a gap in level closes within a working life.</p>
         </summary>
         <div class="work__body">
-          <p>It applies the three-pillar framework from my dissertation to California, starting from what people in each region say decides whether a household can get ahead and stay there, and then checking which of those factors can be measured well enough to compare regions.</p>
+          <div class="work__links"><a href="{{ '/assets/papers/ecosystem-framework.pdf' | relative_url }}">The framework</a> <a href="{{ '/assets/papers/two-crises-one-structure.pdf' | relative_url }}">Two crises, one structure</a> <a href="{{ '/assets/papers/slow-ecosystems.pdf' | relative_url }}">Slow ecosystems</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">NED dashboard, California regional analysis</span><span class="work__tag">Live</span></div>
+          <p class="work__s">The dissertation&rsquo;s framework applied to California, starting from what mayors, community colleges, workforce boards and employers say decides whether a household can get ahead and stay there.</p>
+        </summary>
+        <div class="work__body">
           <div class="work__links"><a href="https://conway1521.github.io/NEDdashboard/" target="_blank" rel="noopener">Launch the dashboard</a></div>
         </div>
       </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Wellbeing and macroeconomics explorer</span><span class="work__tag">Macroeconomics, live, QuantEcon</span></div>
-          <p class="work__s">An interactive version of the SAGE model from my Oxford paper. You can change the parameters and see how the social psychology terms affect what happens to a household during a shock.</p>
-        </summary>
-        <div class="work__body">
-          <p>The model is forthcoming on QuantEcon, the open source project for quantitative economics, computational lectures and tools in Python and Julia founded by Thomas Sargent and John Stachurski and used widely in teaching and research.</p>
-          <div class="work__links"><a href="https://conway1521.github.io/sage-bewley/" target="_blank" rel="noopener">Launch the explorer</a></div>
-        </div>
-      </details>
-
     </div>
-    </section>
-    <section class="tab-panel" role="tabpanel" id="systems-platform" aria-labelledby="tab-systems-platform" hidden>
-    <p class="groupnote">I built these at Radius Intelligence, a workforce planning startup, in 2025 and 2026. The two digital twins are the products, and everything else here is a piece they need, all of it running on a data lake of 220 sources and more than eight million observations. Their supply and demand models were the basis of two annual healthcare workforce analyses Radius produced for a state client. The code and data are private, so each page describes the approach with figures rebuilt from synthetic data.</p>
-    <div class="works">
 
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Employer digital twin</span><span class="work__tag">Data science, econometrics, product</span></div>
-          <p class="work__s">A hospital or care provider wants to know whether its turnover is unusual, what is coming, and what to do about it, and its HR export does not say.</p>
-        </summary>
-        <div class="work__body">
-          <p>I built it on anonymized HR records from hundreds of healthcare employers. It takes an employer&rsquo;s export through to a forecast of turnover and hiring by occupation and facility, and lets the employer test scenarios against that forecast.</p>
-          <div class="work__links"><a href="{{ '/portfolio/employer-twin' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
+    <h3 class="blockhead">Other projects</h3>
+    <p class="groupnote"><a href="https://conway1521.github.io/ai-index/" target="_blank" rel="noopener">AI at Work</a>, a public index of AI use, jobs and training, and the <a href="https://conway1521.github.io/open-inequality-atlas/" target="_blank" rel="noopener">Open Inequality Atlas</a>, which puts wealth next to income across countries.</p>
 
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Labor market digital twin</span><span class="work__tag">Economics, policy, data science</span></div>
-          <p class="work__s">A state planning its healthcare workforce needs to know, occupation by occupation, how many people it will need and where they will come from, and the official projections are years old by the time they arrive.</p>
-        </summary>
-        <div class="work__body">
-          <p>It covers 17 core healthcare occupations and the training providers for them across the US, joined from IPEDS, RAPIDS, CareerOneStop and state licensing boards. Each occupation is modeled as stocks and flows that have to balance, demand is estimated four ways, and the twin reports the gap between supply and demand. Its models were the basis of two annual healthcare workforce analyses for a state client.</p>
-          <div class="work__links"><a href="{{ '/portfolio/labor-market-twin' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Occupation resolver</span><span class="work__tag">Machine learning, LLM systems, data engineering</span></div>
-          <p class="work__s">Employers name the same job a hundred ways, and until those titles are mapped to one taxonomy there is no way to benchmark, forecast or compare across employers.</p>
-        </summary>
-        <div class="work__body">
-          <p>The resolver handles any title through a ten-stage pipeline with three model layers, and both digital twins depend on it. On its first full run it took about 50,000 unique job titles from employer HR records and resolved two thirds of them, and because it keeps what it learns, a second run over the same titles resolved about four in five from memory alone.</p>
-          <div class="work__links"><a href="{{ '/portfolio/occupation-resolver' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Data lake</span><span class="work__tag">Data engineering, data science</span></div>
-          <p class="work__s">Connecting labor market datasets means mapping each one to the federal taxonomy, and the sources differ in units, level of detail, vintage and license.</p>
-        </summary>
-        <div class="work__body">
-          <p>The lake reconciles 220 of them, more than eight million observations, to one occupational and geographic taxonomy, so any source joins to any other. A shared set of definitions settles the differences in one place, and a librarian layer answers questions about what the lake holds.</p>
-          <div class="work__links"><a href="{{ '/portfolio/data-lake' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Workforce blueprints</span><span class="work__tag">Economics, data science</span></div>
-          <p class="work__s">When a new facility is planned, the region needs to know how many workers it will take, in which occupations, and on what schedule.</p>
-        </summary>
-        <div class="work__body">
-          <p>Announcements give a headline headcount and staffing statistics describe past hiring, so the blueprint has to be built from the ground up.</p>
-          <div class="work__links"><a href="{{ '/portfolio/workforce-blueprints' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Occupational opportunity scoring</span><span class="work__tag">Policy, economics</span></div>
-          <p class="work__s">A workforce board mostly wants to know which occupations to invest in and what would help them grow.</p>
-        </summary>
-        <div class="work__body">
-          <p>It scores every occupation on five published pillars, gives each estimate a confidence band, and suggests levers only where the evidence supports them.</p>
-          <div class="work__links"><a href="{{ '/portfolio/opportunity-levers' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Task-based labor market</span><span class="work__tag">Economics, machine learning</span></div>
-          <p class="work__s">The main measures of AI exposure disagree with each other, and claims about AI&rsquo;s effect on jobs have gotten ahead of what anyone can measure.</p>
-        </summary>
-        <div class="work__body">
-          <p>It is a calibrated production function where every parameter is sourced and can be changed. A research paper on it is in progress.</p>
-          <div class="work__links"><a href="{{ '/portfolio/skills-framework' | relative_url }}">How it works</a> <a href="{{ '/assets/papers/skills-dna.pdf' | relative_url }}">The paper</a></div>
-        </div>
-      </details>
-
-      <details class="work">
-        <summary>
-          <div class="work__head"><span class="work__t">Market signals</span><span class="work__tag">Economics, data science</span></div>
-          <p class="work__s">Official statistics come out quarters late, and decisions often have to be made before then.</p>
-        </summary>
-        <div class="work__body">
-          <p>It grades fifteen kinds of early evidence, including job postings, layoff notices and unusual wage moves, by how much each can be trusted, and combines them into two flags, each listing the evidence behind it.</p>
-          <div class="work__links"><a href="{{ '/portfolio/market-signals' | relative_url }}">How it works</a></div>
-        </div>
-      </details>
-
-    </div>
-    <h4 class="subgroup__h">Extra problems</h4>
-    <p class="groupnote">These are smaller pieces from the same platform, each covering a separate data problem, the figure it produces and how far it got. <a href="{{ '/portfolio/extra-problems' | relative_url }}">Read them</a>.</p>
-    </section>
-    <section class="tab-panel" role="tabpanel" id="systems-earlier" aria-labelledby="tab-systems-earlier" hidden>
+    <details class="secfold">
+    <summary class="blockhead anchor" id="earlier">Earlier work, Jobs for the Future</summary>
     <div class="works">
 
       <details class="work">
@@ -350,10 +278,46 @@ title: null
       </details>
 
     </div>
-    </section>
-    </div>
-    </div>
     </details>
+
+    <h3 class="blockhead anchor" id="roles">Roles</h3>
+    <div class="roles">
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Head of data science and engineering, now advisory</div>
+          <div class="role-row__o"><a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">May 2025 &ndash; present</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Senior manager</div>
+          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">Apr 2024 &ndash; Apr 2025</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Program manager, inclusive regional economic development</div>
+          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">Jan 2022 &ndash; Apr 2024</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Research assistant, then research intern</div>
+          <div class="role-row__o">OFCE and Banque de France, Paris</div>
+        </div>
+        <div class="role-row__d">2019, 2021 &ndash; 2022</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Graduate teaching assistant and external grader</div>
+          <div class="role-row__o">Sciences Po School of Public Affairs, INSEAD, Northwestern exchange</div>
+        </div>
+        <div class="role-row__d">2020 &ndash; present</div>
+      </div>
+    </div>
 
     <!-- ---------------- publications ---------------- -->
 

@@ -6,7 +6,7 @@
    and stays visible either way.
    ============================================================ */
 (function () {
-  var ids = ['systems', 'publications'];
+  var ids = ['allresearch', 'earlier', 'publications'];
 
   function openFor(hash) {
     var id = (hash || '').replace(/^#/, '');
