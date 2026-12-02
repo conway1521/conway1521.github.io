@@ -838,3 +838,4 @@ button { font-family: inherit; }
 .pagehead .display { margin: 0; }
 .morelinks { margin-top: var(--space-block); }
 .pagehead + section > .prose:first-child { margin-top: 32px; }
+#inspirations .inspo-intro { margin-top: var(--space-block); }
