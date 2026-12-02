@@ -1,15 +1,209 @@
 ---
-layout: null
+layout: default
+title: Research
 permalink: /research/
-sitemap: false
 ---
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Alessandro Conway</title>
-<link rel="canonical" href="{{ '/#work' | absolute_url }}">
-<meta http-equiv="refresh" content="0; url={{ '/#work' | relative_url }}">
-</head>
-<body><p>This page is now part of the front page. <a href="{{ '/#work' | relative_url }}">Continue</a>.</p></body>
-</html>
+
+<div class="wrap">
+
+  <header class="pagehead">
+    <h1 class="display">Research</h1>
+  </header>
+
+  <section id="research-page" class="anchor">
+    <h3 class="blockhead anchor" id="research">Selected working papers</h3>
+    <p class="groupnote">Three papers from my applied research agenda on labor markets and AI. The rest, with research notes and drafts, are under <a href="#allresearch">All research</a>.</p>
+    <div class="works">
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">An occupational flow account for the United States, 2009 to 2025</span><span class="work__tag">Working paper, 2025</span></div>
+          <p class="work__s">A fifth of recent records in the March CPS are filled in from a donor, and those records supply nearly three quarters of the occupation changes the files show. I rebuild the count on respondents alone for 214 occupations, with the full matrix of where each occupation&rsquo;s workers come from and go.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/occupational-flows.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Outcomes after publicly funded training</span><span class="work__tag">Working paper, 2026</span></div>
+          <p class="work__s">From the public WIOA records of 706,348 people who left training between 2018 and 2023, employed trainees work in the field they trained for 54 percent of the time, against 18 by chance.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/training-outcomes.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">AI exposure at three levels</span><span class="work__tag">Working paper, 2026</span></div>
+          <p class="work__s">Pay, tasks and skills describe the same wage bill, and once each published AI exposure score is placed at the level where it was collected, the capability measures appear to be a single construct. Through 2025, no skill group has moved beyond its normal year-to-year variation.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/skills-dna.pdf' | relative_url }}">Read the paper</a></div>
+        </div>
+      </details>
+    </div>
+
+    <details class="secfold">
+    <summary class="blockhead anchor" id="allresearch">All research</summary>
+    <div class="plate plate--page">
+      <p class="plate__purpose">My papers and research notes are below, and the lines join pieces that are interconnected.</p>
+
+      <div class="rgraph" id="rgraph" data-base="{{ '/' | relative_url }}">
+        <svg viewBox="0 0 960 620" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Network of research papers and notes.">
+          <g id="rg-world">
+            <g id="rg-areas"></g>
+            <g id="rg-edges"></g>
+            <g id="rg-nodes"></g>
+          </g>
+        </svg>
+        <div class="rg-zoom" aria-label="Zoom">
+          <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+          <button type="button" data-zoom="reset" aria-label="Reset the view">&#8634;</button>
+        </div>
+      </div>
+
+      <div class="rg-detail" id="rg-detail" hidden></div>
+
+      <div class="plate__caption">
+        <span class="glyph">&#9673;</span> published &nbsp;&middot;&nbsp;
+        <span class="glyph">&#9679;</span> working paper &nbsp;&middot;&nbsp;
+        <span class="glyph">&#9675;</span> paper in progress &nbsp;&middot;&nbsp;
+        <span class="glyph">&middot;</span> research note
+      </div>
+    </div>
+
+    <script type="application/json" id="research-data">{{ site.data.research | jsonify }}</script>
+
+    <div class="progs" data-tabset="research">
+      <h4 class="subgroup__h">Research areas</h4>
+      <div class="prog-cards" role="tablist" aria-label="Research areas">
+{%- for a in site.data.research.areas %}
+        {%- assign m = site.data.research.nodes | where: "area", a.key %}
+        <button type="button" class="prog-card" role="tab" id="tab-research-{{ a.key }}" data-key="{{ a.key }}" aria-controls="research-{{ a.key }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">
+          <span class="prog-card__t">{{ a.title }}</span>
+          <span class="prog-card__q">{{ a.q }}</span>
+        </button>
+{%- endfor %}
+      </div>
+{%- for a in site.data.research.areas %}
+      {%- assign m = site.data.research.nodes | where: "area", a.key %}
+      <section class="prog-panel" role="tabpanel" id="research-{{ a.key }}" aria-labelledby="tab-research-{{ a.key }}"{% unless forloop.first %} hidden{% endunless %}>
+        <p class="groupnote">{{ a.overview }}</p>
+        <div class="pubs">
+        {%- assign cur = "" %}
+        {%- for n in m %}
+          {%- if n.sub and n.sub != cur %}
+          <div class="pubs__h">{{ n.sub }}</div>
+          {%- assign cur = n.sub %}
+          {%- endif %}
+          <div class="pub-row pub-row--{{ n.k }}">
+            <span class="pub-row__t"><button type="button" class="pub-row__open" data-open="{{ n.id }}">{{ n.title }}</button>{% if n.ref %}<span class="pub-row__id">{{ n.ref }}</span>{% endif %}</span>
+            <span class="pub-row__w">{{ n.kind }}{% if n.when != "" %}<br>{{ n.when }}{% endif %}</span>
+            <span class="pub-row__l">{% if n.download %}{% if n.download contains "http" %}<a href="{{ n.download }}" target="_blank" rel="noopener">{{ n.download_label }}</a>{% else %}<a href="{{ n.download | relative_url }}">{{ n.download_label }}</a>{% endif %}{% endif %}</span>
+          </div>
+        {%- endfor %}
+        </div>
+      </section>
+{%- endfor %}
+      <noscript><style>.prog-panel[hidden] { display: block; }</style></noscript>
+    </div>
+
+    </details>
+
+    <h3 class="blockhead anchor" id="phd">Wellbeing and regional resilience</h3>
+    <p class="groupnote">My PhD asks why some regions get through shocks and others do not, with wellbeing counted more widely than income. It began with my MPhil thesis at Sciences Po, published in Oxford&rsquo;s <i>Social Macroeconomics</i> series.</p>
+    <div class="works">
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Wellbeing and macroeconomics: a SAGE approach</span><span class="work__tag">Oxford Social Macroeconomics series, 2021</span></div>
+          <p class="work__s">In the SAGE model a household manages its means and its needs within an economy, a web of social relationships and a physical place, so the support people draw on in a crisis sits inside the model. A recovery that restores income while leaving social ties damaged does not count as a full one.</p>
+        </summary>
+        <div class="work__body">
+          <p>The interactive version lets you change the parameters and watch a household through a shock. It is forthcoming on QuantEcon, the open source project for quantitative economics founded by Thomas Sargent and John Stachurski.</p>
+          <div class="work__links"><a href="{{ '/assets/papers/wellbeing-macroeconomics.pdf' | relative_url }}">Read the paper</a> <a href="https://conway1521.github.io/sage-bewley/" target="_blank" rel="noopener">Launch the explorer</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">SAGE, version 2</span><span class="work__tag">In progress</span></div>
+          <p class="work__s">Version 2 makes the model quarterly, with unemployment durations, benefit profiles and job search, and calibrates it to France, Germany and Italy. A version with housing as a second asset is being built.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">Regional development ecosystems</span><span class="work__tag">Working papers, 2024&ndash;2026</span></div>
+          <p class="work__s">Three papers build a framework of place, people and economy and then fit its dynamics to 210 European regions over 24 years. A region&rsquo;s level is set mostly by its country, and less than half of a gap in level closes within a working life.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="{{ '/assets/papers/ecosystem-framework.pdf' | relative_url }}">The framework</a> <a href="{{ '/assets/papers/two-crises-one-structure.pdf' | relative_url }}">Two crises, one structure</a> <a href="{{ '/assets/papers/slow-ecosystems.pdf' | relative_url }}">Slow ecosystems</a></div>
+        </div>
+      </details>
+      <details class="work">
+        <summary>
+          <div class="work__head"><span class="work__t">NED dashboard, California regional analysis</span><span class="work__tag">Live</span></div>
+          <p class="work__s">The dissertation&rsquo;s framework applied to California, starting from what mayors, community colleges, workforce boards and employers say decides whether a household can get ahead and stay there.</p>
+        </summary>
+        <div class="work__body">
+          <div class="work__links"><a href="https://conway1521.github.io/NEDdashboard/" target="_blank" rel="noopener">Launch the dashboard</a></div>
+        </div>
+      </details>
+    </div>
+
+    <details class="secfold">
+    <summary class="blockhead anchor" id="publications">Publications and essays</summary>
+    <div class="pubs">
+      <div class="pub-row">
+        <span class="pub-row__t">Unlocking the promise of AI for Black learners and workers</span>
+        <span class="pub-row__w">JFF, May 2025</span>
+        <span class="pub-row__l"><a href="https://www.jff.org/idea/unlocking-the-promise-of-ai-for-black-learners-and-workers/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">From observation to action: multidimensional wellbeing in economic models</span>
+        <span class="pub-row__w">Global Solutions Initiative, Mar 2025</span>
+        <span class="pub-row__l"><a href="https://www.global-solutions-initiative.org/article/from-observation-to-action-the-empirical-case-for-including-multidimensional-wellbeing-in-economic-models/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">Talent strategies supporting small business AI adoption</span>
+        <span class="pub-row__w">JFF, Feb 2025</span>
+        <span class="pub-row__l"><a href="https://info.jff.org/hubfs/Google%20AI%20Toolkits/Talent%20Strategies%20Supporting%20Small%20Business%20AI%20Adoption_VF.pdf" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">The four pillars of worker voice</span>
+        <span class="pub-row__w">JFF, Dec 2024</span>
+        <span class="pub-row__l"><a href="https://www.jff.org/idea/four-pillars-worker-voice/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">Unequal opportunities: quality and diversity in green jobs</span>
+        <span class="pub-row__w">JFF, Jul 2024</span>
+        <span class="pub-row__l"><a href="https://www.jff.org/idea/climate-resilient-employees-sustainable-tomorrow-crest/unequal-opportunities-examining-quality-and-diversity-in-green-jobs/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">How employers can prepare workers for an AI-driven economy</span>
+        <span class="pub-row__w">JFF, Mar 2024</span>
+        <span class="pub-row__l"><a href="https://www.jff.org/how-employers-can-prepare-workers-for-an-ai-driven-economy/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">Regional solutions for growing quality green jobs</span>
+        <span class="pub-row__w">JFF, Feb 2024</span>
+        <span class="pub-row__l"><a href="https://info.jff.org/regional-solutions-for-growing-quality-green-jobs" target="_blank" rel="noopener">Explore</a></span>
+      </div>
+      <div class="pub-row">
+        <span class="pub-row__t">Investing in inclusion and impact across the learner journey</span>
+        <span class="pub-row__w">JFF, Jan 2023</span>
+        <span class="pub-row__l"><a href="https://www.jff.org/idea/investing-inclusion-impact-across-learner-journey/" target="_blank" rel="noopener">Read</a></span>
+      </div>
+    </div>
+    </details>
+  </section>
+
+</div>
+
+<script src="{{ '/assets/js/d3.min.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/tabs.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/research-graph.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/toc.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/section-fold.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

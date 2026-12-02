@@ -1,15 +1,120 @@
 ---
-layout: null
+layout: default
+title: About
 permalink: /about/
-sitemap: false
 ---
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Alessandro Conway</title>
-<link rel="canonical" href="{{ '/#about' | absolute_url }}">
-<meta http-equiv="refresh" content="0; url={{ '/#about' | relative_url }}">
-</head>
-<body><p>This page is now part of the front page. <a href="{{ '/#about' | relative_url }}">Continue</a>.</p></body>
-</html>
+
+<div class="wrap">
+
+  <header class="pagehead">
+    <h1 class="display">About</h1>
+  </header>
+
+  <section id="about" class="anchor">
+    <div class="prose prose--lg">
+      <p>I am an economist. At <a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a> I built a digital twin of the labor market for workforce planning, and I keep an applied research agenda on labor markets and AI that forms my working papers. Alongside that I am finishing a PhD at Paris 8 on resilient regional economies, which grew out of my Oxford work on wellbeing in macroeconomic models.</p>
+
+      <p>Before Radius I spent three years at <a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, where I led the work behind Verizon&rsquo;s initiative to train and place 500,000 underrepresented people in quality careers, built a national green workforce readiness dashboard, and led one of the first national studies of AI job displacement. I work mainly in Python and SQL, with Julia for macroeconomic models and R for econometrics. Outside work I build and play guitars, mix songs, and make olive oil.</p>
+    </div>
+
+
+    <p class="inspo-intro">Here are some inspirations of mine:</p>
+
+    <div class="inspo" id="inspo" data-base="{{ '/assets/images/' | relative_url }}" hidden>
+      <button class="inspo__nav inspo__nav--prev" type="button" aria-label="Previous">&larr;</button>
+      <div class="inspo__track" id="inspo-track"></div>
+      <button class="inspo__nav inspo__nav--next" type="button" aria-label="Next">&rarr;</button>
+    </div>
+  </section>
+
+  <section id="roles-sec" class="anchor">
+    <h3 class="blockhead anchor" id="roles">Roles</h3>
+    <div class="roles">
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Head of data science and engineering</div>
+          <div class="role-row__o"><a href="https://ri-labs.com" target="_blank" rel="noopener">Radius Intelligence</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">May 2025 &ndash; present</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Senior manager</div>
+          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">Apr 2024 &ndash; Apr 2025</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Program manager, inclusive regional economic development</div>
+          <div class="role-row__o"><a href="https://www.jff.org" target="_blank" rel="noopener">Jobs for the Future</a>, San Francisco</div>
+        </div>
+        <div class="role-row__d">Jan 2022 &ndash; Apr 2024</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Research assistant, then research intern</div>
+          <div class="role-row__o">OFCE and Banque de France, Paris</div>
+        </div>
+        <div class="role-row__d">2019, 2021 &ndash; 2022</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">Graduate teaching assistant and external grader</div>
+          <div class="role-row__o">Sciences Po School of Public Affairs, INSEAD, Northwestern exchange</div>
+        </div>
+        <div class="role-row__d">2020 &ndash; present</div>
+      </div>
+    </div>
+
+    <!-- ---------------- publications ---------------- -->
+
+  </section>
+
+  <section id="education" class="anchor">
+    <div class="sechead">
+      <h2 class="sechead__h">Education</h2>
+    </div>
+    <div class="roles">
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">PhD in economics</div>
+          <div class="role-row__o">Universit&eacute; Paris 8. Dissertation on inclusive economic development using an ecosystem approach, supervised by Thibault Darcillon and Matteo Cavallaro at Paris 8 and Francesco Saraceno at Sciences Po and OFCE.</div>
+        </div>
+        <div class="role-row__d">2024 &ndash; present</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">MPhil in economics</div>
+          <div class="role-row__o">Sciences Po, Paris. Fulbright scholar. Thesis supervised by Xavier Ragot at OFCE and published in the University of Oxford Social Macroeconomics series.</div>
+        </div>
+        <div class="role-row__d">2018 &ndash; 2020</div>
+      </div>
+      <div class="role-row">
+        <div>
+          <div class="role-row__t">BPhil in economics, international and area studies</div>
+          <div class="role-row__o">University of Pittsburgh Honors College. Double major, Brackenridge fellow.</div>
+        </div>
+        <div class="role-row__d">2013 &ndash; 2017</div>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="contact" class="anchor">
+    <div class="sechead">
+      <h2 class="sechead__h">Contact</h2>
+    </div>
+    <p class="groupnote">Best reached by email or LinkedIn, and I am happy to talk through any of the above.</p>
+    <div class="inline-links">
+      <a href="mailto:alessandro.conway@gmail.com">alessandro.conway@gmail.com</a>
+      <a href="https://www.linkedin.com/in/alessandro-conway/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/conway1521" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://alessandroconway.substack.com" target="_blank" rel="noopener">Substack</a>
+    </div>
+  </section>
+
+</div>
+
+<script src="{{ '/assets/js/inspo.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/toc.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

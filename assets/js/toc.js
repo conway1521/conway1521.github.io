@@ -22,7 +22,8 @@
   rail.setAttribute('aria-label', 'Sections');
 
   var items = heads.map(function (h) {
-    var label = h.tagName === 'SECTION' ? h.querySelector('.sechead__h').textContent.trim() : h.textContent.trim();
+    var sh = h.tagName === 'SECTION' ? h.querySelector('.sechead__h') : null;
+    var label = sh ? sh.textContent.trim() : (h.tagName === 'SECTION' ? h.id.charAt(0).toUpperCase() + h.id.slice(1) : h.textContent.trim());
     var a = document.createElement('a');
     a.className = 'toc__i';
     a.href = '#' + h.id;
