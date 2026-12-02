@@ -544,6 +544,7 @@ button { font-family: inherit; }
   .joi { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
+  .hero__social { gap: 10px 16px; }
   .wrap { padding: 16px 22px 80px; }
   .nav, .foot { padding-left: 22px; padding-right: 22px; }
   .display { font-size: 30px; }
@@ -802,7 +803,7 @@ button { font-family: inherit; }
    the rule and the plate does not repeat it */
 .plate--page { border-top: none; padding-top: 0; margin: 0; }
 
-.inspo-intro { font-size: 13.5px; color: var(--muted); margin: var(--space-section) 0 12px; max-width: var(--measure-text); }
+.inspo-intro { font-size: 13.5px; color: var(--muted); margin: 32px 0 12px; max-width: var(--measure-text); }
 
 /* four papers are the current focus: the status mark is unchanged, the
    label is promoted to full ink and ruled underneath */

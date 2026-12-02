@@ -43,10 +43,9 @@
     }
   }
 
-  /* The strip sits at the foot of a long page and weighs more than the
-     rest of it put together, so nothing is fetched until the reader is
-     within a screen or so of it. The box is hidden until then, so the
-     sentinel is the line introducing it. */
+  /* The images are heavy, so nothing is fetched until the reader is
+     within a screen or so of the strip. The box is hidden until then,
+     so the sentinel is the line introducing it. */
   var sentinel = box.previousElementSibling || box;
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
