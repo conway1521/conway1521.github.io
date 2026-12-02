@@ -690,7 +690,7 @@ button { font-family: inherit; }
    Research programs: cards that open one program at a time.
    ============================================================ */
 .progs { margin-top: var(--space-tight, 28px); max-width: var(--measure-list); }
-.prog-panel .pub-row { grid-template-columns: 1fr 190px 78px; transition: background 0.15s ease-out; }
+.prog-panel .pub-row { grid-template-columns: 1fr 240px 78px; transition: background 0.15s ease-out; }
 .prog-panel .pub-row:hover { background: linear-gradient(90deg, transparent, var(--trough) 12%, var(--trough) 88%, transparent); }
 @media (max-width: 640px) { .prog-panel .pub-row { grid-template-columns: 1fr auto; } }
 .prog-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 0 0 22px; }
